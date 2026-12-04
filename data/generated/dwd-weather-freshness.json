@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "source": "DWD weather snapshot v2",
-  "sourceStatus": "partial",
-  "lastAttemptAt": "2026-12-04T11:05:32Z",
+  "sourceStatus": "ok",
+  "lastAttemptAt": "2026-12-04T19:44:17Z",
   "lastSuccessfulAt": null,
   "snapshotPublishedAt": null,
-  "derivedAt": "2026-12-04T11:05:37.584789Z",
+  "derivedAt": "2026-12-04T19:44:22.261309Z",
   "observations": {
     "temperatureHumidity": {
-      "status": "stale",
-      "measuredAt": "2026-12-04T09:20:00Z",
-      "retrievedAt": "2026-12-04T11:05:32Z",
+      "status": "ok",
+      "measuredAt": "2026-12-04T18:50:00Z",
+      "retrievedAt": "2026-12-04T19:44:17Z",
       "freshnessThresholdMinutes": 60,
       "availableFields": [
         "temperatureC",
@@ -19,18 +19,18 @@
       ]
     },
     "stationPressure": {
-      "status": "stale",
-      "measuredAt": "2026-12-04T09:20:00Z",
-      "retrievedAt": "2026-12-04T11:05:32Z",
+      "status": "ok",
+      "measuredAt": "2026-12-04T18:50:00Z",
+      "retrievedAt": "2026-12-04T19:44:17Z",
       "freshnessThresholdMinutes": 60,
       "availableFields": [
         "stationPressureHpa"
       ]
     },
     "wind": {
-      "status": "stale",
-      "measuredAt": "2026-12-04T09:20:00Z",
-      "retrievedAt": "2026-12-04T11:05:32Z",
+      "status": "ok",
+      "measuredAt": "2026-12-04T18:50:00Z",
+      "retrievedAt": "2026-12-04T19:44:17Z",
       "freshnessThresholdMinutes": 60,
       "availableFields": [
         "windSpeedKmh",
@@ -38,18 +38,18 @@
       ]
     },
     "windGust": {
-      "status": "stale",
-      "measuredAt": "2026-12-04T09:20:00Z",
-      "retrievedAt": "2026-12-04T11:05:32Z",
+      "status": "ok",
+      "measuredAt": "2026-12-04T18:50:00Z",
+      "retrievedAt": "2026-12-04T19:44:17Z",
       "freshnessThresholdMinutes": 60,
       "availableFields": [
         "windGustKmh"
       ]
     },
     "precipitation": {
-      "status": "stale",
-      "measuredAt": "2026-12-04T09:20:00Z",
-      "retrievedAt": "2026-12-04T11:05:32Z",
+      "status": "ok",
+      "measuredAt": "2026-12-04T19:20:00Z",
+      "retrievedAt": "2026-12-04T19:44:17Z",
       "freshnessThresholdMinutes": 60,
       "availableFields": [
         "precipitation10MinMm"
@@ -58,20 +58,12 @@
   },
   "forecast": {
     "status": "ok",
-    "issuedAt": "2026-12-04T09:00:00Z",
-    "retrievedAt": "2026-12-04T11:05:32Z",
-    "validAt": "2026-12-04T12:00:00Z",
-    "validThrough": "2026-12-14T16:00:00.000Z",
+    "issuedAt": "2026-12-04T15:00:00Z",
+    "retrievedAt": "2026-12-04T19:44:17Z",
+    "validAt": "2026-12-04T20:00:00Z",
+    "validThrough": "2026-12-14T22:00:00.000Z",
     "hasUsablePoint": true,
     "usableValidTimes": [
-      "2026-12-04T12:00:00Z",
-      "2026-12-04T13:00:00Z",
-      "2026-12-04T14:00:00Z",
-      "2026-12-04T15:00:00Z",
-      "2026-12-04T16:00:00Z",
-      "2026-12-04T17:00:00Z",
-      "2026-12-04T18:00:00Z",
-      "2026-12-04T19:00:00Z",
       "2026-12-04T20:00:00Z",
       "2026-12-04T21:00:00Z",
       "2026-12-04T22:00:00Z",
@@ -308,7 +300,13 @@
       "2026-12-14T13:00:00Z",
       "2026-12-14T14:00:00Z",
       "2026-12-14T15:00:00Z",
-      "2026-12-14T16:00:00Z"
+      "2026-12-14T16:00:00Z",
+      "2026-12-14T17:00:00Z",
+      "2026-12-14T18:00:00Z",
+      "2026-12-14T19:00:00Z",
+      "2026-12-14T20:00:00Z",
+      "2026-12-14T21:00:00Z",
+      "2026-12-14T22:00:00Z"
     ]
   }
 }
