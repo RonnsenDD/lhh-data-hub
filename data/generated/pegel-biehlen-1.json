@@ -4,197 +4,17 @@
   "stationNumber": "5530302",
   "river": "Schwarze Elster",
   "latestMeasurement": {
-    "waterLevelCm": 29.0,
-    "measuredAt": "2026-12-04T07:45:00+01:00",
-    "measuredAtUtc": "2026-12-04T06:45:00Z"
+    "waterLevelCm": 28.0,
+    "measuredAt": "2026-12-04T16:30:00+01:00",
+    "measuredAtUtc": "2026-12-04T15:30:00Z"
   },
-  "retrievedAt": "2026-12-04T06:59:44.935350Z",
-  "ageMinutes": 14,
+  "retrievedAt": "2026-12-04T15:51:12.598671Z",
+  "ageMinutes": 21,
   "freshnessThresholdMinutes": 45,
   "status": "ok",
   "statusReason": "Messwert innerhalb der Frischegrenze",
   "invalidRowsSkipped": 0,
   "history": [
-    {
-      "measuredAt": "2026-12-03T08:00:00+01:00",
-      "measuredAtUtc": "2026-12-03T07:00:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T08:15:00+01:00",
-      "measuredAtUtc": "2026-12-03T07:15:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T08:30:00+01:00",
-      "measuredAtUtc": "2026-12-03T07:30:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T08:45:00+01:00",
-      "measuredAtUtc": "2026-12-03T07:45:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T09:00:00+01:00",
-      "measuredAtUtc": "2026-12-03T08:00:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T09:15:00+01:00",
-      "measuredAtUtc": "2026-12-03T08:15:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T09:30:00+01:00",
-      "measuredAtUtc": "2026-12-03T08:30:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T09:45:00+01:00",
-      "measuredAtUtc": "2026-12-03T08:45:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T10:00:00+01:00",
-      "measuredAtUtc": "2026-12-03T09:00:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T10:15:00+01:00",
-      "measuredAtUtc": "2026-12-03T09:15:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T10:30:00+01:00",
-      "measuredAtUtc": "2026-12-03T09:30:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T10:45:00+01:00",
-      "measuredAtUtc": "2026-12-03T09:45:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T11:00:00+01:00",
-      "measuredAtUtc": "2026-12-03T10:00:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T11:15:00+01:00",
-      "measuredAtUtc": "2026-12-03T10:15:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T11:30:00+01:00",
-      "measuredAtUtc": "2026-12-03T10:30:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T11:45:00+01:00",
-      "measuredAtUtc": "2026-12-03T10:45:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T12:00:00+01:00",
-      "measuredAtUtc": "2026-12-03T11:00:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T12:15:00+01:00",
-      "measuredAtUtc": "2026-12-03T11:15:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T12:30:00+01:00",
-      "measuredAtUtc": "2026-12-03T11:30:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T12:45:00+01:00",
-      "measuredAtUtc": "2026-12-03T11:45:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T13:00:00+01:00",
-      "measuredAtUtc": "2026-12-03T12:00:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T13:15:00+01:00",
-      "measuredAtUtc": "2026-12-03T12:15:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T13:30:00+01:00",
-      "measuredAtUtc": "2026-12-03T12:30:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T13:45:00+01:00",
-      "measuredAtUtc": "2026-12-03T12:45:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T14:00:00+01:00",
-      "measuredAtUtc": "2026-12-03T13:00:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T14:15:00+01:00",
-      "measuredAtUtc": "2026-12-03T13:15:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T14:30:00+01:00",
-      "measuredAtUtc": "2026-12-03T13:30:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T14:45:00+01:00",
-      "measuredAtUtc": "2026-12-03T13:45:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T15:00:00+01:00",
-      "measuredAtUtc": "2026-12-03T14:00:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T15:15:00+01:00",
-      "measuredAtUtc": "2026-12-03T14:15:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T15:30:00+01:00",
-      "measuredAtUtc": "2026-12-03T14:30:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T15:45:00+01:00",
-      "measuredAtUtc": "2026-12-03T14:45:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T16:00:00+01:00",
-      "measuredAtUtc": "2026-12-03T15:00:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T16:15:00+01:00",
-      "measuredAtUtc": "2026-12-03T15:15:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T16:30:00+01:00",
-      "measuredAtUtc": "2026-12-03T15:30:00Z",
-      "waterLevelCm": 29.0
-    },
-    {
-      "measuredAt": "2026-12-03T16:45:00+01:00",
-      "measuredAtUtc": "2026-12-03T15:45:00Z",
-      "waterLevelCm": 29.0
-    },
     {
       "measuredAt": "2026-12-03T17:00:00+01:00",
       "measuredAtUtc": "2026-12-03T16:00:00Z",
@@ -494,6 +314,181 @@
       "measuredAt": "2026-12-04T07:45:00+01:00",
       "measuredAtUtc": "2026-12-04T06:45:00Z",
       "waterLevelCm": 29.0
+    },
+    {
+      "measuredAt": "2026-12-04T08:00:00+01:00",
+      "measuredAtUtc": "2026-12-04T07:00:00Z",
+      "waterLevelCm": 29.0
+    },
+    {
+      "measuredAt": "2026-12-04T08:15:00+01:00",
+      "measuredAtUtc": "2026-12-04T07:15:00Z",
+      "waterLevelCm": 28.0
+    },
+    {
+      "measuredAt": "2026-12-04T08:30:00+01:00",
+      "measuredAtUtc": "2026-12-04T07:30:00Z",
+      "waterLevelCm": 29.0
+    },
+    {
+      "measuredAt": "2026-12-04T08:45:00+01:00",
+      "measuredAtUtc": "2026-12-04T07:45:00Z",
+      "waterLevelCm": 29.0
+    },
+    {
+      "measuredAt": "2026-12-04T09:00:00+01:00",
+      "measuredAtUtc": "2026-12-04T08:00:00Z",
+      "waterLevelCm": 29.0
+    },
+    {
+      "measuredAt": "2026-12-04T09:15:00+01:00",
+      "measuredAtUtc": "2026-12-04T08:15:00Z",
+      "waterLevelCm": 29.0
+    },
+    {
+      "measuredAt": "2026-12-04T09:30:00+01:00",
+      "measuredAtUtc": "2026-12-04T08:30:00Z",
+      "waterLevelCm": 29.0
+    },
+    {
+      "measuredAt": "2026-12-04T09:45:00+01:00",
+      "measuredAtUtc": "2026-12-04T08:45:00Z",
+      "waterLevelCm": 29.0
+    },
+    {
+      "measuredAt": "2026-12-04T10:00:00+01:00",
+      "measuredAtUtc": "2026-12-04T09:00:00Z",
+      "waterLevelCm": 29.0
+    },
+    {
+      "measuredAt": "2026-12-04T10:15:00+01:00",
+      "measuredAtUtc": "2026-12-04T09:15:00Z",
+      "waterLevelCm": 29.0
+    },
+    {
+      "measuredAt": "2026-12-04T10:30:00+01:00",
+      "measuredAtUtc": "2026-12-04T09:30:00Z",
+      "waterLevelCm": 29.0
+    },
+    {
+      "measuredAt": "2026-12-04T10:45:00+01:00",
+      "measuredAtUtc": "2026-12-04T09:45:00Z",
+      "waterLevelCm": 29.0
+    },
+    {
+      "measuredAt": "2026-12-04T11:00:00+01:00",
+      "measuredAtUtc": "2026-12-04T10:00:00Z",
+      "waterLevelCm": 29.0
+    },
+    {
+      "measuredAt": "2026-12-04T11:15:00+01:00",
+      "measuredAtUtc": "2026-12-04T10:15:00Z",
+      "waterLevelCm": 29.0
+    },
+    {
+      "measuredAt": "2026-12-04T11:30:00+01:00",
+      "measuredAtUtc": "2026-12-04T10:30:00Z",
+      "waterLevelCm": 29.0
+    },
+    {
+      "measuredAt": "2026-12-04T11:45:00+01:00",
+      "measuredAtUtc": "2026-12-04T10:45:00Z",
+      "waterLevelCm": 29.0
+    },
+    {
+      "measuredAt": "2026-12-04T12:00:00+01:00",
+      "measuredAtUtc": "2026-12-04T11:00:00Z",
+      "waterLevelCm": 29.0
+    },
+    {
+      "measuredAt": "2026-12-04T12:15:00+01:00",
+      "measuredAtUtc": "2026-12-04T11:15:00Z",
+      "waterLevelCm": 29.0
+    },
+    {
+      "measuredAt": "2026-12-04T12:30:00+01:00",
+      "measuredAtUtc": "2026-12-04T11:30:00Z",
+      "waterLevelCm": 29.0
+    },
+    {
+      "measuredAt": "2026-12-04T12:45:00+01:00",
+      "measuredAtUtc": "2026-12-04T11:45:00Z",
+      "waterLevelCm": 28.0
+    },
+    {
+      "measuredAt": "2026-12-04T13:00:00+01:00",
+      "measuredAtUtc": "2026-12-04T12:00:00Z",
+      "waterLevelCm": 28.0
+    },
+    {
+      "measuredAt": "2026-12-04T13:15:00+01:00",
+      "measuredAtUtc": "2026-12-04T12:15:00Z",
+      "waterLevelCm": 28.0
+    },
+    {
+      "measuredAt": "2026-12-04T13:30:00+01:00",
+      "measuredAtUtc": "2026-12-04T12:30:00Z",
+      "waterLevelCm": 28.0
+    },
+    {
+      "measuredAt": "2026-12-04T13:45:00+01:00",
+      "measuredAtUtc": "2026-12-04T12:45:00Z",
+      "waterLevelCm": 28.0
+    },
+    {
+      "measuredAt": "2026-12-04T14:00:00+01:00",
+      "measuredAtUtc": "2026-12-04T13:00:00Z",
+      "waterLevelCm": 28.0
+    },
+    {
+      "measuredAt": "2026-12-04T14:15:00+01:00",
+      "measuredAtUtc": "2026-12-04T13:15:00Z",
+      "waterLevelCm": 28.0
+    },
+    {
+      "measuredAt": "2026-12-04T14:30:00+01:00",
+      "measuredAtUtc": "2026-12-04T13:30:00Z",
+      "waterLevelCm": 28.0
+    },
+    {
+      "measuredAt": "2026-12-04T14:45:00+01:00",
+      "measuredAtUtc": "2026-12-04T13:45:00Z",
+      "waterLevelCm": 29.0
+    },
+    {
+      "measuredAt": "2026-12-04T15:00:00+01:00",
+      "measuredAtUtc": "2026-12-04T14:00:00Z",
+      "waterLevelCm": 28.0
+    },
+    {
+      "measuredAt": "2026-12-04T15:15:00+01:00",
+      "measuredAtUtc": "2026-12-04T14:15:00Z",
+      "waterLevelCm": 28.0
+    },
+    {
+      "measuredAt": "2026-12-04T15:30:00+01:00",
+      "measuredAtUtc": "2026-12-04T14:30:00Z",
+      "waterLevelCm": 28.0
+    },
+    {
+      "measuredAt": "2026-12-04T15:45:00+01:00",
+      "measuredAtUtc": "2026-12-04T14:45:00Z",
+      "waterLevelCm": 28.0
+    },
+    {
+      "measuredAt": "2026-12-04T16:00:00+01:00",
+      "measuredAtUtc": "2026-12-04T15:00:00Z",
+      "waterLevelCm": 28.0
+    },
+    {
+      "measuredAt": "2026-12-04T16:15:00+01:00",
+      "measuredAtUtc": "2026-12-04T15:15:00Z",
+      "waterLevelCm": 28.0
+    },
+    {
+      "measuredAt": "2026-12-04T16:30:00+01:00",
+      "measuredAtUtc": "2026-12-04T15:30:00Z",
+      "waterLevelCm": 28.0
     }
   ],
   "source": {
@@ -503,5 +498,5 @@
   },
   "officialAlarmLevel": null,
   "officialAlarmLevelNote": "Keine amtliche Alarmstufe aus dem Messwert abgeleitet.",
-  "lastAttemptAt": "2026-12-04T06:59:44.935350Z"
+  "lastAttemptAt": "2026-12-04T15:51:12.598671Z"
 }
