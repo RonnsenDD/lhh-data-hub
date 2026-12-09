@@ -19,11 +19,11 @@
         "distanceKm": 12.7
       },
       "product": "10-minute air temperature / relative humidity / dew point / station pressure",
-      "measuredAt": "2026-12-08T16:20:00Z",
-      "measuredAtLocal": "2026-12-08T17:20:00+01:00",
-      "retrievedAt": "2026-12-08T17:01:58Z",
-      "retrievedAtLocal": "2026-12-08T18:01:58+01:00",
-      "ageMinutes": 42.0,
+      "measuredAt": "2026-12-09T01:50:00Z",
+      "measuredAtLocal": "2026-12-09T02:50:00+01:00",
+      "retrievedAt": "2026-12-09T02:29:36Z",
+      "retrievedAtLocal": "2026-12-09T03:29:36+01:00",
+      "ageMinutes": 39.6,
       "freshnessThresholdMinutes": 60,
       "qualityLevel": 2,
       "units": {
@@ -32,9 +32,9 @@
         "dewPointC": "°C"
       },
       "values": {
-        "temperatureC": 3.3,
-        "relativeHumidityPercent": 94.5,
-        "dewPointC": 2.5
+        "temperatureC": 0.2,
+        "relativeHumidityPercent": 96.8,
+        "dewPointC": -0.3
       },
       "source": {
         "provider": "DWD Climate Data Center (CDC)",
@@ -54,18 +54,18 @@
         "distanceKm": 23.5
       },
       "product": "10-minute station pressure",
-      "measuredAt": "2026-12-08T16:20:00Z",
-      "measuredAtLocal": "2026-12-08T17:20:00+01:00",
-      "retrievedAt": "2026-12-08T17:01:58Z",
-      "retrievedAtLocal": "2026-12-08T18:01:58+01:00",
-      "ageMinutes": 42.0,
+      "measuredAt": "2026-12-09T01:50:00Z",
+      "measuredAtLocal": "2026-12-09T02:50:00+01:00",
+      "retrievedAt": "2026-12-09T02:29:36Z",
+      "retrievedAtLocal": "2026-12-09T03:29:36+01:00",
+      "ageMinutes": 39.6,
       "freshnessThresholdMinutes": 60,
       "qualityLevel": 2,
       "units": {
         "stationPressureHpa": "hPa"
       },
       "values": {
-        "stationPressureHpa": 1014.8
+        "stationPressureHpa": 1011.6
       },
       "source": {
         "provider": "DWD Climate Data Center (CDC)",
@@ -85,11 +85,11 @@
         "distanceKm": 23.5
       },
       "product": "10-minute wind speed and direction",
-      "measuredAt": "2026-12-08T16:20:00Z",
-      "measuredAtLocal": "2026-12-08T17:20:00+01:00",
-      "retrievedAt": "2026-12-08T17:01:58Z",
-      "retrievedAtLocal": "2026-12-08T18:01:58+01:00",
-      "ageMinutes": 42.0,
+      "measuredAt": "2026-12-09T01:50:00Z",
+      "measuredAtLocal": "2026-12-09T02:50:00+01:00",
+      "retrievedAt": "2026-12-09T02:29:36Z",
+      "retrievedAtLocal": "2026-12-09T03:29:36+01:00",
+      "ageMinutes": 39.6,
       "freshnessThresholdMinutes": 60,
       "qualityLevel": 2,
       "units": {
@@ -97,8 +97,8 @@
         "windDirectionDeg": "degree"
       },
       "values": {
-        "windSpeedKmh": 5.04,
-        "windDirectionDeg": 280.0
+        "windSpeedKmh": 5.4,
+        "windDirectionDeg": 180.0
       },
       "source": {
         "provider": "DWD Climate Data Center (CDC)",
@@ -118,18 +118,18 @@
         "distanceKm": 23.5
       },
       "product": "10-minute extreme wind (maximum gust)",
-      "measuredAt": "2026-12-08T16:20:00Z",
-      "measuredAtLocal": "2026-12-08T17:20:00+01:00",
-      "retrievedAt": "2026-12-08T17:01:58Z",
-      "retrievedAtLocal": "2026-12-08T18:01:58+01:00",
-      "ageMinutes": 42.0,
+      "measuredAt": "2026-12-09T01:50:00Z",
+      "measuredAtLocal": "2026-12-09T02:50:00+01:00",
+      "retrievedAt": "2026-12-09T02:29:36Z",
+      "retrievedAtLocal": "2026-12-09T03:29:36+01:00",
+      "ageMinutes": 39.6,
       "freshnessThresholdMinutes": 60,
       "qualityLevel": 2,
       "units": {
         "windGustKmh": "km/h"
       },
       "values": {
-        "windGustKmh": 7.92
+        "windGustKmh": 6.48
       },
       "source": {
         "provider": "DWD Climate Data Center (CDC)",
@@ -149,18 +149,18 @@
         "distanceKm": 12.7
       },
       "product": "10-minute precipitation sum",
-      "measuredAt": "2026-12-08T16:20:00Z",
-      "measuredAtLocal": "2026-12-08T17:20:00+01:00",
-      "retrievedAt": "2026-12-08T17:01:58Z",
-      "retrievedAtLocal": "2026-12-08T18:01:58+01:00",
-      "ageMinutes": 42.0,
+      "measuredAt": "2026-12-09T01:50:00Z",
+      "measuredAtLocal": "2026-12-09T02:50:00+01:00",
+      "retrievedAt": "2026-12-09T02:29:36Z",
+      "retrievedAtLocal": "2026-12-09T03:29:36+01:00",
+      "ageMinutes": 39.6,
       "freshnessThresholdMinutes": 60,
       "qualityLevel": 2,
       "units": {
         "precipitation10MinMm": "mm"
       },
       "values": {
-        "precipitation10MinMm": 0.0
+        "precipitation10MinMm": 0.08
       },
       "source": {
         "provider": "DWD Climate Data Center (CDC)",
@@ -181,11 +181,11 @@
       "longitude": 14.0
     },
     "distanceKm": 17.34,
-    "issuedAt": "2026-12-08T15:00:00Z",
-    "issuedAtLocal": "2026-12-08T16:00:00+01:00",
-    "retrievedAt": "2026-12-08T17:01:58Z",
-    "retrievedAtLocal": "2026-12-08T18:01:58+01:00",
-    "ageHours": 2.03,
+    "issuedAt": "2026-12-08T21:00:00Z",
+    "issuedAtLocal": "2026-12-08T22:00:00+01:00",
+    "retrievedAt": "2026-12-09T02:29:36Z",
+    "retrievedAtLocal": "2026-12-09T03:29:36+01:00",
+    "ageHours": 5.49,
     "models": [
       {
         "name": "ICON",
@@ -193,104 +193,20 @@
       },
       {
         "name": "ECMWF/IFS",
-        "referenceTime": "2026-12-08T00:00:00Z"
+        "referenceTime": "2026-12-08T12:00:00Z"
       }
     ],
     "points": [
       {
-        "validAt": "2026-12-08T16:00:00Z",
-        "validAtLocal": "2026-12-08T17:00:00+01:00",
-        "values": {
-          "temperatureC": 2.6,
-          "windDirectionDeg": 290,
-          "windSpeedKmh": 14.83,
-          "windGustKmh": 22.21,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1027.1,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
-        }
-      },
-      {
-        "validAt": "2026-12-08T17:00:00Z",
-        "validAtLocal": "2026-12-08T18:00:00+01:00",
-        "values": {
-          "temperatureC": 2.1,
-          "windDirectionDeg": 285,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 20.38,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1027.2,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
-        }
-      },
-      {
-        "validAt": "2026-12-08T18:00:00Z",
-        "validAtLocal": "2026-12-08T19:00:00+01:00",
-        "values": {
-          "temperatureC": 1.7,
-          "windDirectionDeg": 283,
-          "windSpeedKmh": 9.25,
-          "windGustKmh": 16.67,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1027.3,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
-        }
-      },
-      {
-        "validAt": "2026-12-08T19:00:00Z",
-        "validAtLocal": "2026-12-08T20:00:00+01:00",
-        "values": {
-          "temperatureC": 1.5,
-          "windDirectionDeg": 272,
-          "windSpeedKmh": 9.25,
-          "windGustKmh": 14.83,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1027.3,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
-        }
-      },
-      {
-        "validAt": "2026-12-08T20:00:00Z",
-        "validAtLocal": "2026-12-08T21:00:00+01:00",
-        "values": {
-          "temperatureC": 1.4,
-          "windDirectionDeg": 260,
-          "windSpeedKmh": 7.42,
-          "windGustKmh": 12.96,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1027.3,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
-        }
-      },
-      {
-        "validAt": "2026-12-08T21:00:00Z",
-        "validAtLocal": "2026-12-08T22:00:00+01:00",
-        "values": {
-          "temperatureC": 1.2,
-          "windDirectionDeg": 259,
-          "windSpeedKmh": 7.42,
-          "windGustKmh": 12.96,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1027.1,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
-        }
-      },
-      {
         "validAt": "2026-12-08T22:00:00Z",
         "validAtLocal": "2026-12-08T23:00:00+01:00",
         "values": {
-          "temperatureC": 1.0,
-          "windDirectionDeg": 231,
-          "windSpeedKmh": 7.42,
+          "temperatureC": 0.9,
+          "windDirectionDeg": 237,
+          "windSpeedKmh": 5.54,
           "windGustKmh": 11.12,
           "precipitation1hMm": 0,
-          "pressureHpa": 1026.7,
+          "pressureHpa": 1026.8,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -299,8 +215,8 @@
         "validAt": "2026-12-08T23:00:00Z",
         "validAtLocal": "2026-12-09T00:00:00+01:00",
         "values": {
-          "temperatureC": 0.7,
-          "windDirectionDeg": 215,
+          "temperatureC": 0.9,
+          "windDirectionDeg": 218,
           "windSpeedKmh": 5.54,
           "windGustKmh": 11.12,
           "precipitation1hMm": 0,
@@ -314,11 +230,11 @@
         "validAtLocal": "2026-12-09T01:00:00+01:00",
         "values": {
           "temperatureC": 1.0,
-          "windDirectionDeg": 208,
+          "windDirectionDeg": 212,
           "windSpeedKmh": 5.54,
           "windGustKmh": 11.12,
           "precipitation1hMm": 0,
-          "pressureHpa": 1025.7,
+          "pressureHpa": 1025.8,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -327,12 +243,12 @@
         "validAt": "2026-12-09T01:00:00Z",
         "validAtLocal": "2026-12-09T02:00:00+01:00",
         "values": {
-          "temperatureC": 1.0,
+          "temperatureC": 1.1,
           "windDirectionDeg": 204,
-          "windSpeedKmh": 7.42,
+          "windSpeedKmh": 5.54,
           "windGustKmh": 11.12,
           "precipitation1hMm": 0,
-          "pressureHpa": 1024.8,
+          "pressureHpa": 1025.0,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -341,12 +257,12 @@
         "validAt": "2026-12-09T02:00:00Z",
         "validAtLocal": "2026-12-09T03:00:00+01:00",
         "values": {
-          "temperatureC": 1.7,
-          "windDirectionDeg": 209,
+          "temperatureC": 1.4,
+          "windDirectionDeg": 206,
           "windSpeedKmh": 7.42,
           "windGustKmh": 12.96,
           "precipitation1hMm": 0,
-          "pressureHpa": 1023.9,
+          "pressureHpa": 1024.1,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -355,26 +271,26 @@
         "validAt": "2026-12-09T03:00:00Z",
         "validAtLocal": "2026-12-09T04:00:00+01:00",
         "values": {
-          "temperatureC": 2.0,
-          "windDirectionDeg": 213,
+          "temperatureC": 1.6,
+          "windDirectionDeg": 210,
           "windSpeedKmh": 7.42,
-          "windGustKmh": 14.83,
+          "windGustKmh": 12.96,
           "precipitation1hMm": 0.1,
-          "pressureHpa": 1022.9,
-          "weatherCode": 61,
-          "weatherSymbol": "rain"
+          "pressureHpa": 1023.1,
+          "weatherCode": 51,
+          "weatherSymbol": "drizzle"
         }
       },
       {
         "validAt": "2026-12-09T04:00:00Z",
         "validAtLocal": "2026-12-09T05:00:00+01:00",
         "values": {
-          "temperatureC": 2.2,
-          "windDirectionDeg": 219,
+          "temperatureC": 1.9,
+          "windDirectionDeg": 214,
           "windSpeedKmh": 9.25,
-          "windGustKmh": 16.67,
+          "windGustKmh": 14.83,
           "precipitation1hMm": 0.1,
-          "pressureHpa": 1022.1,
+          "pressureHpa": 1022.2,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -383,9 +299,9 @@
         "validAt": "2026-12-09T05:00:00Z",
         "validAtLocal": "2026-12-09T06:00:00+01:00",
         "values": {
-          "temperatureC": 2.3,
-          "windDirectionDeg": 226,
-          "windSpeedKmh": 11.12,
+          "temperatureC": 2.1,
+          "windDirectionDeg": 221,
+          "windSpeedKmh": 9.25,
           "windGustKmh": 18.5,
           "precipitation1hMm": 0.1,
           "pressureHpa": 1021.3,
@@ -397,12 +313,12 @@
         "validAt": "2026-12-09T06:00:00Z",
         "validAtLocal": "2026-12-09T07:00:00+01:00",
         "values": {
-          "temperatureC": 2.4,
-          "windDirectionDeg": 226,
+          "temperatureC": 2.1,
+          "windDirectionDeg": 223,
           "windSpeedKmh": 11.12,
-          "windGustKmh": 20.38,
+          "windGustKmh": 18.5,
           "precipitation1hMm": 0.2,
-          "pressureHpa": 1020.6,
+          "pressureHpa": 1020.7,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -411,12 +327,12 @@
         "validAt": "2026-12-09T07:00:00Z",
         "validAtLocal": "2026-12-09T08:00:00+01:00",
         "values": {
-          "temperatureC": 2.4,
-          "windDirectionDeg": 224,
-          "windSpeedKmh": 12.96,
+          "temperatureC": 2.1,
+          "windDirectionDeg": 222,
+          "windSpeedKmh": 11.12,
           "windGustKmh": 20.38,
           "precipitation1hMm": 0.3,
-          "pressureHpa": 1019.6,
+          "pressureHpa": 1019.8,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -425,12 +341,12 @@
         "validAt": "2026-12-09T08:00:00Z",
         "validAtLocal": "2026-12-09T09:00:00+01:00",
         "values": {
-          "temperatureC": 2.5,
-          "windDirectionDeg": 224,
+          "temperatureC": 2.2,
+          "windDirectionDeg": 222,
           "windSpeedKmh": 12.96,
           "windGustKmh": 22.21,
           "precipitation1hMm": 0.4,
-          "pressureHpa": 1018.7,
+          "pressureHpa": 1019.0,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -439,12 +355,12 @@
         "validAt": "2026-12-09T09:00:00Z",
         "validAtLocal": "2026-12-09T10:00:00+01:00",
         "values": {
-          "temperatureC": 2.3,
-          "windDirectionDeg": 224,
-          "windSpeedKmh": 14.83,
+          "temperatureC": 2.1,
+          "windDirectionDeg": 222,
+          "windSpeedKmh": 12.96,
           "windGustKmh": 24.08,
           "precipitation1hMm": 0.6,
-          "pressureHpa": 1017.7,
+          "pressureHpa": 1018.2,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -453,12 +369,12 @@
         "validAt": "2026-12-09T10:00:00Z",
         "validAtLocal": "2026-12-09T11:00:00+01:00",
         "values": {
-          "temperatureC": 2.2,
-          "windDirectionDeg": 223,
+          "temperatureC": 2.3,
+          "windDirectionDeg": 221,
           "windSpeedKmh": 14.83,
           "windGustKmh": 25.92,
           "precipitation1hMm": 0.7,
-          "pressureHpa": 1016.7,
+          "pressureHpa": 1017.1,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -468,11 +384,11 @@
         "validAtLocal": "2026-12-09T12:00:00+01:00",
         "values": {
           "temperatureC": 2.4,
-          "windDirectionDeg": 223,
+          "windDirectionDeg": 222,
           "windSpeedKmh": 14.83,
           "windGustKmh": 27.79,
-          "precipitation1hMm": 0.8,
-          "pressureHpa": 1015.5,
+          "precipitation1hMm": 0.9,
+          "pressureHpa": 1015.8,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -482,11 +398,11 @@
         "validAtLocal": "2026-12-09T13:00:00+01:00",
         "values": {
           "temperatureC": 2.3,
-          "windDirectionDeg": 225,
-          "windSpeedKmh": 14.83,
-          "windGustKmh": 27.79,
-          "precipitation1hMm": 0.8,
-          "pressureHpa": 1014.4,
+          "windDirectionDeg": 223,
+          "windSpeedKmh": 16.67,
+          "windGustKmh": 29.63,
+          "precipitation1hMm": 0.9,
+          "pressureHpa": 1014.7,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -496,13 +412,13 @@
         "validAtLocal": "2026-12-09T14:00:00+01:00",
         "values": {
           "temperatureC": 2.4,
-          "windDirectionDeg": 227,
+          "windDirectionDeg": 224,
           "windSpeedKmh": 16.67,
-          "windGustKmh": 27.79,
-          "precipitation1hMm": 0.8,
-          "pressureHpa": 1013.4,
-          "weatherCode": 53,
-          "weatherSymbol": "drizzle"
+          "windGustKmh": 31.5,
+          "precipitation1hMm": 0.9,
+          "pressureHpa": 1013.5,
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
         }
       },
       {
@@ -510,13 +426,13 @@
         "validAtLocal": "2026-12-09T15:00:00+01:00",
         "values": {
           "temperatureC": 2.6,
-          "windDirectionDeg": 228,
+          "windDirectionDeg": 225,
           "windSpeedKmh": 16.67,
-          "windGustKmh": 29.63,
-          "precipitation1hMm": 0.8,
+          "windGustKmh": 31.5,
+          "precipitation1hMm": 0.7,
           "pressureHpa": 1012.3,
-          "weatherCode": 53,
-          "weatherSymbol": "drizzle"
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
         }
       },
       {
@@ -524,25 +440,25 @@
         "validAtLocal": "2026-12-09T16:00:00+01:00",
         "values": {
           "temperatureC": 2.6,
-          "windDirectionDeg": 234,
+          "windDirectionDeg": 233,
           "windSpeedKmh": 16.67,
-          "windGustKmh": 29.63,
-          "precipitation1hMm": 0.8,
-          "pressureHpa": 1011.6,
-          "weatherCode": 53,
-          "weatherSymbol": "drizzle"
+          "windGustKmh": 31.5,
+          "precipitation1hMm": 0.7,
+          "pressureHpa": 1011.5,
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
         }
       },
       {
         "validAt": "2026-12-09T16:00:00Z",
         "validAtLocal": "2026-12-09T17:00:00+01:00",
         "values": {
-          "temperatureC": 2.9,
-          "windDirectionDeg": 239,
+          "temperatureC": 2.8,
+          "windDirectionDeg": 237,
           "windSpeedKmh": 16.67,
-          "windGustKmh": 29.63,
+          "windGustKmh": 31.5,
           "precipitation1hMm": 0.7,
-          "pressureHpa": 1010.8,
+          "pressureHpa": 1010.7,
           "weatherCode": 53,
           "weatherSymbol": "drizzle"
         }
@@ -551,26 +467,26 @@
         "validAt": "2026-12-09T17:00:00Z",
         "validAtLocal": "2026-12-09T18:00:00+01:00",
         "values": {
-          "temperatureC": 3.1,
-          "windDirectionDeg": 244,
+          "temperatureC": 3.0,
+          "windDirectionDeg": 240,
           "windSpeedKmh": 18.5,
-          "windGustKmh": 29.63,
+          "windGustKmh": 31.5,
           "precipitation1hMm": 0.7,
-          "pressureHpa": 1010.4,
-          "weatherCode": 53,
-          "weatherSymbol": "drizzle"
+          "pressureHpa": 1010.2,
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
         }
       },
       {
         "validAt": "2026-12-09T18:00:00Z",
         "validAtLocal": "2026-12-09T19:00:00+01:00",
         "values": {
-          "temperatureC": 3.8,
-          "windDirectionDeg": 251,
+          "temperatureC": 3.5,
+          "windDirectionDeg": 249,
           "windSpeedKmh": 18.5,
           "windGustKmh": 31.5,
           "precipitation1hMm": 0.6,
-          "pressureHpa": 1010.0,
+          "pressureHpa": 1009.8,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -579,12 +495,12 @@
         "validAt": "2026-12-09T19:00:00Z",
         "validAtLocal": "2026-12-09T20:00:00+01:00",
         "values": {
-          "temperatureC": 4.0,
-          "windDirectionDeg": 254,
-          "windSpeedKmh": 18.5,
+          "temperatureC": 3.9,
+          "windDirectionDeg": 252,
+          "windSpeedKmh": 20.38,
           "windGustKmh": 33.34,
-          "precipitation1hMm": 0.6,
-          "pressureHpa": 1009.8,
+          "precipitation1hMm": 0.7,
+          "pressureHpa": 1009.6,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -593,13 +509,13 @@
         "validAt": "2026-12-09T20:00:00Z",
         "validAtLocal": "2026-12-09T21:00:00+01:00",
         "values": {
-          "temperatureC": 4.3,
+          "temperatureC": 4.2,
           "windDirectionDeg": 258,
           "windSpeedKmh": 18.5,
-          "windGustKmh": 31.5,
+          "windGustKmh": 33.34,
           "precipitation1hMm": 0.6,
-          "pressureHpa": 1009.7,
-          "weatherCode": 51,
+          "pressureHpa": 1009.6,
+          "weatherCode": 53,
           "weatherSymbol": "drizzle"
         }
       },
@@ -607,13 +523,13 @@
         "validAt": "2026-12-09T21:00:00Z",
         "validAtLocal": "2026-12-09T22:00:00+01:00",
         "values": {
-          "temperatureC": 4.6,
+          "temperatureC": 4.5,
           "windDirectionDeg": 260,
           "windSpeedKmh": 18.5,
           "windGustKmh": 31.5,
-          "precipitation1hMm": 0.5,
-          "pressureHpa": 1009.7,
-          "weatherCode": 51,
+          "precipitation1hMm": 0.6,
+          "pressureHpa": 1009.6,
+          "weatherCode": 53,
           "weatherSymbol": "drizzle"
         }
       },
@@ -621,11 +537,11 @@
         "validAt": "2026-12-09T22:00:00Z",
         "validAtLocal": "2026-12-09T23:00:00+01:00",
         "values": {
-          "temperatureC": 4.9,
-          "windDirectionDeg": 264,
+          "temperatureC": 4.8,
+          "windDirectionDeg": 262,
           "windSpeedKmh": 18.5,
-          "windGustKmh": 31.5,
-          "precipitation1hMm": 0.4,
+          "windGustKmh": 33.34,
+          "precipitation1hMm": 0.3,
           "pressureHpa": 1009.6,
           "weatherCode": 51,
           "weatherSymbol": "drizzle"
@@ -635,12 +551,12 @@
         "validAt": "2026-12-09T23:00:00Z",
         "validAtLocal": "2026-12-10T00:00:00+01:00",
         "values": {
-          "temperatureC": 5.2,
-          "windDirectionDeg": 267,
+          "temperatureC": 5.0,
+          "windDirectionDeg": 266,
           "windSpeedKmh": 20.38,
           "windGustKmh": 33.34,
           "precipitation1hMm": 0.3,
-          "pressureHpa": 1009.6,
+          "pressureHpa": 1009.7,
           "weatherCode": 51,
           "weatherSymbol": "drizzle"
         }
@@ -649,8 +565,8 @@
         "validAt": "2026-12-10T00:00:00Z",
         "validAtLocal": "2026-12-10T01:00:00+01:00",
         "values": {
-          "temperatureC": 5.3,
-          "windDirectionDeg": 269,
+          "temperatureC": 5.2,
+          "windDirectionDeg": 268,
           "windSpeedKmh": 20.38,
           "windGustKmh": 33.34,
           "precipitation1hMm": 0.2,
@@ -663,10 +579,10 @@
         "validAt": "2026-12-10T01:00:00Z",
         "validAtLocal": "2026-12-10T02:00:00+01:00",
         "values": {
-          "temperatureC": 5.4,
-          "windDirectionDeg": 269,
+          "temperatureC": 5.5,
+          "windDirectionDeg": 270,
           "windSpeedKmh": 20.38,
-          "windGustKmh": 33.34,
+          "windGustKmh": 35.17,
           "precipitation1hMm": 0.2,
           "pressureHpa": 1009.6,
           "weatherCode": 51,
@@ -677,11 +593,11 @@
         "validAt": "2026-12-10T02:00:00Z",
         "validAtLocal": "2026-12-10T03:00:00+01:00",
         "values": {
-          "temperatureC": 5.5,
-          "windDirectionDeg": 270,
+          "temperatureC": 5.6,
+          "windDirectionDeg": 272,
           "windSpeedKmh": 20.38,
-          "windGustKmh": 33.34,
-          "precipitation1hMm": 0.2,
+          "windGustKmh": 35.17,
+          "precipitation1hMm": 0.3,
           "pressureHpa": 1009.5,
           "weatherCode": 51,
           "weatherSymbol": "drizzle"
@@ -691,8 +607,8 @@
         "validAt": "2026-12-10T03:00:00Z",
         "validAtLocal": "2026-12-10T04:00:00+01:00",
         "values": {
-          "temperatureC": 5.4,
-          "windDirectionDeg": 269,
+          "temperatureC": 5.5,
+          "windDirectionDeg": 271,
           "windSpeedKmh": 20.38,
           "windGustKmh": 33.34,
           "precipitation1hMm": 0.2,
@@ -705,11 +621,11 @@
         "validAt": "2026-12-10T04:00:00Z",
         "validAtLocal": "2026-12-10T05:00:00+01:00",
         "values": {
-          "temperatureC": 5.6,
-          "windDirectionDeg": 269,
+          "temperatureC": 5.8,
+          "windDirectionDeg": 272,
           "windSpeedKmh": 20.38,
           "windGustKmh": 33.34,
-          "precipitation1hMm": 0.3,
+          "precipitation1hMm": 0.2,
           "pressureHpa": 1009.4,
           "weatherCode": 51,
           "weatherSymbol": "drizzle"
@@ -719,12 +635,12 @@
         "validAt": "2026-12-10T05:00:00Z",
         "validAtLocal": "2026-12-10T06:00:00+01:00",
         "values": {
-          "temperatureC": 5.9,
-          "windDirectionDeg": 268,
+          "temperatureC": 6.0,
+          "windDirectionDeg": 270,
           "windSpeedKmh": 20.38,
           "windGustKmh": 33.34,
-          "precipitation1hMm": 0.3,
-          "pressureHpa": 1009.1,
+          "precipitation1hMm": 0.4,
+          "pressureHpa": 1009.3,
           "weatherCode": 51,
           "weatherSymbol": "drizzle"
         }
@@ -733,12 +649,12 @@
         "validAt": "2026-12-10T06:00:00Z",
         "validAtLocal": "2026-12-10T07:00:00+01:00",
         "values": {
-          "temperatureC": 5.7,
-          "windDirectionDeg": 266,
+          "temperatureC": 5.9,
+          "windDirectionDeg": 267,
           "windSpeedKmh": 20.38,
           "windGustKmh": 33.34,
-          "precipitation1hMm": 0.3,
-          "pressureHpa": 1009.1,
+          "precipitation1hMm": 0.2,
+          "pressureHpa": 1009.2,
           "weatherCode": 51,
           "weatherSymbol": "drizzle"
         }
@@ -747,12 +663,12 @@
         "validAt": "2026-12-10T07:00:00Z",
         "validAtLocal": "2026-12-10T08:00:00+01:00",
         "values": {
-          "temperatureC": 5.8,
+          "temperatureC": 5.9,
           "windDirectionDeg": 264,
           "windSpeedKmh": 20.38,
           "windGustKmh": 33.34,
-          "precipitation1hMm": 0.1,
-          "pressureHpa": 1008.7,
+          "precipitation1hMm": 0.2,
+          "pressureHpa": 1008.8,
           "weatherCode": 51,
           "weatherSymbol": "drizzle"
         }
@@ -762,11 +678,11 @@
         "validAtLocal": "2026-12-10T09:00:00+01:00",
         "values": {
           "temperatureC": 5.9,
-          "windDirectionDeg": 260,
+          "windDirectionDeg": 258,
           "windSpeedKmh": 18.5,
-          "windGustKmh": 31.5,
-          "precipitation1hMm": 0.1,
-          "pressureHpa": 1008.2,
+          "windGustKmh": 33.34,
+          "precipitation1hMm": 0.2,
+          "pressureHpa": 1008.3,
           "weatherCode": 51,
           "weatherSymbol": "drizzle"
         }
@@ -775,14 +691,14 @@
         "validAt": "2026-12-10T09:00:00Z",
         "validAtLocal": "2026-12-10T10:00:00+01:00",
         "values": {
-          "temperatureC": 5.9,
-          "windDirectionDeg": 255,
-          "windSpeedKmh": 18.5,
+          "temperatureC": 6.0,
+          "windDirectionDeg": 254,
+          "windSpeedKmh": 16.67,
           "windGustKmh": 31.5,
-          "precipitation1hMm": 0.1,
+          "precipitation1hMm": 0.2,
           "pressureHpa": 1007.8,
-          "weatherCode": 61,
-          "weatherSymbol": "rain"
+          "weatherCode": 51,
+          "weatherSymbol": "drizzle"
         }
       },
       {
@@ -790,25 +706,25 @@
         "validAtLocal": "2026-12-10T11:00:00+01:00",
         "values": {
           "temperatureC": 6.3,
-          "windDirectionDeg": 254,
+          "windDirectionDeg": 252,
           "windSpeedKmh": 18.5,
           "windGustKmh": 31.5,
-          "precipitation1hMm": 0.2,
-          "pressureHpa": 1007.2,
-          "weatherCode": 61,
-          "weatherSymbol": "rain"
+          "precipitation1hMm": 0.3,
+          "pressureHpa": 1006.8,
+          "weatherCode": 51,
+          "weatherSymbol": "drizzle"
         }
       },
       {
         "validAt": "2026-12-10T11:00:00Z",
         "validAtLocal": "2026-12-10T12:00:00+01:00",
         "values": {
-          "temperatureC": 6.5,
-          "windDirectionDeg": 250,
-          "windSpeedKmh": 18.5,
+          "temperatureC": 6.4,
+          "windDirectionDeg": 248,
+          "windSpeedKmh": 16.67,
           "windGustKmh": 29.63,
           "precipitation1hMm": 0.3,
-          "pressureHpa": 1006.2,
+          "pressureHpa": 1006.0,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -817,26 +733,26 @@
         "validAt": "2026-12-10T12:00:00Z",
         "validAtLocal": "2026-12-10T13:00:00+01:00",
         "values": {
-          "temperatureC": 6.4,
-          "windDirectionDeg": 244,
+          "temperatureC": 6.3,
+          "windDirectionDeg": 240,
           "windSpeedKmh": 16.67,
           "windGustKmh": 29.63,
           "precipitation1hMm": 0.3,
-          "pressureHpa": 1005.1,
-          "weatherCode": 61,
-          "weatherSymbol": "rain"
+          "pressureHpa": 1005.0,
+          "weatherCode": 51,
+          "weatherSymbol": "drizzle"
         }
       },
       {
         "validAt": "2026-12-10T13:00:00Z",
         "validAtLocal": "2026-12-10T14:00:00+01:00",
         "values": {
-          "temperatureC": 6.5,
-          "windDirectionDeg": 241,
-          "windSpeedKmh": 16.67,
+          "temperatureC": 6.3,
+          "windDirectionDeg": 236,
+          "windSpeedKmh": 14.83,
           "windGustKmh": 29.63,
           "precipitation1hMm": 0.4,
-          "pressureHpa": 1003.9,
+          "pressureHpa": 1003.5,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -845,13 +761,13 @@
         "validAt": "2026-12-10T14:00:00Z",
         "validAtLocal": "2026-12-10T15:00:00+01:00",
         "values": {
-          "temperatureC": 6.3,
-          "windDirectionDeg": 232,
+          "temperatureC": 6.1,
+          "windDirectionDeg": 230,
           "windSpeedKmh": 14.83,
           "windGustKmh": 27.79,
-          "precipitation1hMm": 0.5,
-          "pressureHpa": 1002.6,
-          "weatherCode": 51,
+          "precipitation1hMm": 0.6,
+          "pressureHpa": 1002.2,
+          "weatherCode": 53,
           "weatherSymbol": "drizzle"
         }
       },
@@ -859,12 +775,12 @@
         "validAt": "2026-12-10T15:00:00Z",
         "validAtLocal": "2026-12-10T16:00:00+01:00",
         "values": {
-          "temperatureC": 6.1,
-          "windDirectionDeg": 228,
+          "temperatureC": 5.9,
+          "windDirectionDeg": 223,
           "windSpeedKmh": 14.83,
           "windGustKmh": 25.92,
-          "precipitation1hMm": 0.6,
-          "pressureHpa": 1001.5,
+          "precipitation1hMm": 0.8,
+          "pressureHpa": 1001.0,
           "weatherCode": 53,
           "weatherSymbol": "drizzle"
         }
@@ -873,12 +789,12 @@
         "validAt": "2026-12-10T16:00:00Z",
         "validAtLocal": "2026-12-10T17:00:00+01:00",
         "values": {
-          "temperatureC": 5.9,
-          "windDirectionDeg": 219,
+          "temperatureC": 5.8,
+          "windDirectionDeg": 214,
           "windSpeedKmh": 14.83,
-          "windGustKmh": 24.08,
-          "precipitation1hMm": 0.5,
-          "pressureHpa": 1000.3,
+          "windGustKmh": 25.92,
+          "precipitation1hMm": 0.7,
+          "pressureHpa": 999.7,
           "weatherCode": 53,
           "weatherSymbol": "drizzle"
         }
@@ -888,11 +804,11 @@
         "validAtLocal": "2026-12-10T18:00:00+01:00",
         "values": {
           "temperatureC": 6.0,
-          "windDirectionDeg": 220,
-          "windSpeedKmh": 12.96,
-          "windGustKmh": 24.08,
-          "precipitation1hMm": 0.5,
-          "pressureHpa": 999.5,
+          "windDirectionDeg": 212,
+          "windSpeedKmh": 14.83,
+          "windGustKmh": 25.92,
+          "precipitation1hMm": 0.6,
+          "pressureHpa": 998.6,
           "weatherCode": 53,
           "weatherSymbol": "drizzle"
         }
@@ -901,12 +817,12 @@
         "validAt": "2026-12-10T18:00:00Z",
         "validAtLocal": "2026-12-10T19:00:00+01:00",
         "values": {
-          "temperatureC": 6.4,
-          "windDirectionDeg": 221,
-          "windSpeedKmh": 12.96,
-          "windGustKmh": 24.08,
-          "precipitation1hMm": 0.6,
-          "pressureHpa": 998.8,
+          "temperatureC": 6.2,
+          "windDirectionDeg": 214,
+          "windSpeedKmh": 14.83,
+          "windGustKmh": 27.79,
+          "precipitation1hMm": 0.7,
+          "pressureHpa": 997.7,
           "weatherCode": 53,
           "weatherSymbol": "drizzle"
         }
@@ -915,12 +831,12 @@
         "validAt": "2026-12-10T19:00:00Z",
         "validAtLocal": "2026-12-10T20:00:00+01:00",
         "values": {
-          "temperatureC": 6.4,
-          "windDirectionDeg": 224,
-          "windSpeedKmh": 12.96,
-          "windGustKmh": 24.08,
-          "precipitation1hMm": 0.8,
-          "pressureHpa": 998.0,
+          "temperatureC": 6.2,
+          "windDirectionDeg": 219,
+          "windSpeedKmh": 14.83,
+          "windGustKmh": 27.79,
+          "precipitation1hMm": 0.7,
+          "pressureHpa": 996.9,
           "weatherCode": 53,
           "weatherSymbol": "drizzle"
         }
@@ -929,12 +845,12 @@
         "validAt": "2026-12-10T20:00:00Z",
         "validAtLocal": "2026-12-10T21:00:00+01:00",
         "values": {
-          "temperatureC": 6.4,
-          "windDirectionDeg": 229,
-          "windSpeedKmh": 12.96,
-          "windGustKmh": 24.08,
-          "precipitation1hMm": 0.8,
-          "pressureHpa": 997.2,
+          "temperatureC": 6.5,
+          "windDirectionDeg": 232,
+          "windSpeedKmh": 14.83,
+          "windGustKmh": 29.63,
+          "precipitation1hMm": 0.7,
+          "pressureHpa": 996.3,
           "weatherCode": 53,
           "weatherSymbol": "drizzle"
         }
@@ -943,12 +859,12 @@
         "validAt": "2026-12-10T21:00:00Z",
         "validAtLocal": "2026-12-10T22:00:00+01:00",
         "values": {
-          "temperatureC": 6.2,
-          "windDirectionDeg": 233,
-          "windSpeedKmh": 14.83,
-          "windGustKmh": 27.79,
-          "precipitation1hMm": 0.8,
-          "pressureHpa": 997.3,
+          "temperatureC": 6.1,
+          "windDirectionDeg": 238,
+          "windSpeedKmh": 16.67,
+          "windGustKmh": 29.63,
+          "precipitation1hMm": 0.6,
+          "pressureHpa": 996.5,
           "weatherCode": 53,
           "weatherSymbol": "drizzle"
         }
@@ -957,12 +873,12 @@
         "validAt": "2026-12-10T22:00:00Z",
         "validAtLocal": "2026-12-10T23:00:00+01:00",
         "values": {
-          "temperatureC": 6.1,
-          "windDirectionDeg": 249,
-          "windSpeedKmh": 14.83,
-          "windGustKmh": 25.92,
+          "temperatureC": 5.9,
+          "windDirectionDeg": 258,
+          "windSpeedKmh": 16.67,
+          "windGustKmh": 31.5,
           "precipitation1hMm": 0.7,
-          "pressureHpa": 997.0,
+          "pressureHpa": 996.0,
           "weatherCode": 53,
           "weatherSymbol": "drizzle"
         }
@@ -971,12 +887,12 @@
         "validAt": "2026-12-10T23:00:00Z",
         "validAtLocal": "2026-12-11T00:00:00+01:00",
         "values": {
-          "temperatureC": 5.8,
-          "windDirectionDeg": 277,
-          "windSpeedKmh": 12.96,
-          "windGustKmh": 29.63,
-          "precipitation1hMm": 0.6,
-          "pressureHpa": 997.2,
+          "temperatureC": 5.6,
+          "windDirectionDeg": 275,
+          "windSpeedKmh": 16.67,
+          "windGustKmh": 33.34,
+          "precipitation1hMm": 0.7,
+          "pressureHpa": 996.3,
           "weatherCode": 53,
           "weatherSymbol": "drizzle"
         }
@@ -985,12 +901,12 @@
         "validAt": "2026-12-11T00:00:00Z",
         "validAtLocal": "2026-12-11T01:00:00+01:00",
         "values": {
-          "temperatureC": 5.1,
-          "windDirectionDeg": 299,
-          "windSpeedKmh": 12.96,
-          "windGustKmh": 25.92,
-          "precipitation1hMm": 0.6,
-          "pressureHpa": 997.2,
+          "temperatureC": 4.9,
+          "windDirectionDeg": 294,
+          "windSpeedKmh": 16.67,
+          "windGustKmh": 33.34,
+          "precipitation1hMm": 0.8,
+          "pressureHpa": 996.4,
           "weatherCode": 53,
           "weatherSymbol": "drizzle"
         }
@@ -999,12 +915,12 @@
         "validAt": "2026-12-11T01:00:00Z",
         "validAtLocal": "2026-12-11T02:00:00+01:00",
         "values": {
-          "temperatureC": 4.8,
-          "windDirectionDeg": 304,
-          "windSpeedKmh": 16.67,
-          "windGustKmh": 31.5,
+          "temperatureC": 4.7,
+          "windDirectionDeg": 298,
+          "windSpeedKmh": 20.38,
+          "windGustKmh": 35.17,
           "precipitation1hMm": 0.5,
-          "pressureHpa": 998.2,
+          "pressureHpa": 997.2,
           "weatherCode": 51,
           "weatherSymbol": "drizzle"
         }
@@ -1013,12 +929,12 @@
         "validAt": "2026-12-11T02:00:00Z",
         "validAtLocal": "2026-12-11T03:00:00+01:00",
         "values": {
-          "temperatureC": 4.5,
-          "windDirectionDeg": 307,
-          "windSpeedKmh": 16.67,
-          "windGustKmh": 31.5,
-          "precipitation1hMm": 0.5,
-          "pressureHpa": 998.9,
+          "temperatureC": 4.0,
+          "windDirectionDeg": 300,
+          "windSpeedKmh": 20.38,
+          "windGustKmh": 37.04,
+          "precipitation1hMm": 0.6,
+          "pressureHpa": 998.8,
           "weatherCode": 51,
           "weatherSymbol": "drizzle"
         }
@@ -1027,11 +943,11 @@
         "validAt": "2026-12-11T03:00:00Z",
         "validAtLocal": "2026-12-11T04:00:00+01:00",
         "values": {
-          "temperatureC": 3.8,
-          "windDirectionDeg": 302,
-          "windSpeedKmh": 18.5,
-          "windGustKmh": 33.34,
-          "precipitation1hMm": 0.4,
+          "temperatureC": 3.1,
+          "windDirectionDeg": 300,
+          "windSpeedKmh": 20.38,
+          "windGustKmh": 37.04,
+          "precipitation1hMm": 0.5,
           "pressureHpa": 999.9,
           "weatherCode": 51,
           "weatherSymbol": "drizzle"
@@ -1041,12 +957,12 @@
         "validAt": "2026-12-11T04:00:00Z",
         "validAtLocal": "2026-12-11T05:00:00+01:00",
         "values": {
-          "temperatureC": 3.1,
-          "windDirectionDeg": 292,
-          "windSpeedKmh": 18.5,
-          "windGustKmh": 31.5,
+          "temperatureC": 2.7,
+          "windDirectionDeg": 294,
+          "windSpeedKmh": 20.38,
+          "windGustKmh": 37.04,
           "precipitation1hMm": 0.4,
-          "pressureHpa": 1001.1,
+          "pressureHpa": 1000.5,
           "weatherCode": 51,
           "weatherSymbol": "drizzle"
         }
@@ -1055,40 +971,40 @@
         "validAt": "2026-12-11T05:00:00Z",
         "validAtLocal": "2026-12-11T06:00:00+01:00",
         "values": {
-          "temperatureC": 2.7,
-          "windDirectionDeg": 287,
-          "windSpeedKmh": 18.5,
-          "windGustKmh": 33.34,
-          "precipitation1hMm": 0.3,
-          "pressureHpa": 1001.8,
-          "weatherCode": 51,
-          "weatherSymbol": "drizzle"
+          "temperatureC": 2.2,
+          "windDirectionDeg": 291,
+          "windSpeedKmh": 20.38,
+          "windGustKmh": 35.17,
+          "precipitation1hMm": 0.2,
+          "pressureHpa": 1001.1,
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
         }
       },
       {
         "validAt": "2026-12-11T06:00:00Z",
         "validAtLocal": "2026-12-11T07:00:00+01:00",
         "values": {
-          "temperatureC": 2.4,
-          "windDirectionDeg": 279,
+          "temperatureC": 1.8,
+          "windDirectionDeg": 282,
           "windSpeedKmh": 20.38,
-          "windGustKmh": 33.34,
-          "precipitation1hMm": 0.2,
-          "pressureHpa": 1002.6,
-          "weatherCode": 51,
-          "weatherSymbol": "drizzle"
+          "windGustKmh": 35.17,
+          "precipitation1hMm": 0.1,
+          "pressureHpa": 1001.6,
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
         }
       },
       {
         "validAt": "2026-12-11T07:00:00Z",
         "validAtLocal": "2026-12-11T08:00:00+01:00",
         "values": {
-          "temperatureC": 2.4,
-          "windDirectionDeg": 272,
-          "windSpeedKmh": 18.5,
-          "windGustKmh": 31.5,
+          "temperatureC": 1.7,
+          "windDirectionDeg": 276,
+          "windSpeedKmh": 20.38,
+          "windGustKmh": 35.17,
           "precipitation1hMm": 0.1,
-          "pressureHpa": 1002.9,
+          "pressureHpa": 1002.1,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -1097,12 +1013,12 @@
         "validAt": "2026-12-11T08:00:00Z",
         "validAtLocal": "2026-12-11T09:00:00+01:00",
         "values": {
-          "temperatureC": 2.4,
-          "windDirectionDeg": 269,
-          "windSpeedKmh": 18.5,
-          "windGustKmh": 31.5,
+          "temperatureC": 2.0,
+          "windDirectionDeg": 270,
+          "windSpeedKmh": 20.38,
+          "windGustKmh": 35.17,
           "precipitation1hMm": 0.1,
-          "pressureHpa": 1003.5,
+          "pressureHpa": 1002.7,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -1111,12 +1027,12 @@
         "validAt": "2026-12-11T09:00:00Z",
         "validAtLocal": "2026-12-11T10:00:00+01:00",
         "values": {
-          "temperatureC": 2.6,
-          "windDirectionDeg": 268,
+          "temperatureC": 2.3,
+          "windDirectionDeg": 270,
           "windSpeedKmh": 20.38,
-          "windGustKmh": 33.34,
+          "windGustKmh": 35.17,
           "precipitation1hMm": 0.1,
-          "pressureHpa": 1003.9,
+          "pressureHpa": 1003.0,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -1125,12 +1041,12 @@
         "validAt": "2026-12-11T10:00:00Z",
         "validAtLocal": "2026-12-11T11:00:00+01:00",
         "values": {
-          "temperatureC": 2.8,
+          "temperatureC": 2.3,
           "windDirectionDeg": 268,
-          "windSpeedKmh": 22.21,
-          "windGustKmh": 37.04,
-          "precipitation1hMm": 0.1,
-          "pressureHpa": 1004.1,
+          "windSpeedKmh": 20.38,
+          "windGustKmh": 35.17,
+          "precipitation1hMm": 0.2,
+          "pressureHpa": 1003.4,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -1139,12 +1055,12 @@
         "validAt": "2026-12-11T11:00:00Z",
         "validAtLocal": "2026-12-11T12:00:00+01:00",
         "values": {
-          "temperatureC": 2.9,
-          "windDirectionDeg": 271,
-          "windSpeedKmh": 24.08,
-          "windGustKmh": 38.88,
-          "precipitation1hMm": 0.1,
-          "pressureHpa": 1004.1,
+          "temperatureC": 2.7,
+          "windDirectionDeg": 268,
+          "windSpeedKmh": 22.21,
+          "windGustKmh": 37.04,
+          "precipitation1hMm": 0.2,
+          "pressureHpa": 1003.0,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -1153,12 +1069,12 @@
         "validAt": "2026-12-11T12:00:00Z",
         "validAtLocal": "2026-12-11T13:00:00+01:00",
         "values": {
-          "temperatureC": 3.1,
-          "windDirectionDeg": 273,
-          "windSpeedKmh": 24.08,
-          "windGustKmh": 38.88,
+          "temperatureC": 2.8,
+          "windDirectionDeg": 271,
+          "windSpeedKmh": 22.21,
+          "windGustKmh": 37.04,
           "precipitation1hMm": 0.2,
-          "pressureHpa": 1003.9,
+          "pressureHpa": 1002.8,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -1167,12 +1083,12 @@
         "validAt": "2026-12-11T13:00:00Z",
         "validAtLocal": "2026-12-11T14:00:00+01:00",
         "values": {
-          "temperatureC": 3.0,
-          "windDirectionDeg": 273,
+          "temperatureC": 2.7,
+          "windDirectionDeg": 272,
           "windSpeedKmh": 22.21,
-          "windGustKmh": 38.88,
+          "windGustKmh": 37.04,
           "precipitation1hMm": 0.2,
-          "pressureHpa": 1004.2,
+          "pressureHpa": 1003.0,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -1181,12 +1097,12 @@
         "validAt": "2026-12-11T14:00:00Z",
         "validAtLocal": "2026-12-11T15:00:00+01:00",
         "values": {
-          "temperatureC": 2.8,
-          "windDirectionDeg": 270,
-          "windSpeedKmh": 22.21,
+          "temperatureC": 2.5,
+          "windDirectionDeg": 271,
+          "windSpeedKmh": 20.38,
           "windGustKmh": 37.04,
-          "precipitation1hMm": 0.2,
-          "pressureHpa": 1004.2,
+          "precipitation1hMm": 0.3,
+          "pressureHpa": 1003.2,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -1195,12 +1111,12 @@
         "validAt": "2026-12-11T15:00:00Z",
         "validAtLocal": "2026-12-11T16:00:00+01:00",
         "values": {
-          "temperatureC": 2.7,
-          "windDirectionDeg": 272,
-          "windSpeedKmh": 22.21,
-          "windGustKmh": 38.88,
+          "temperatureC": 2.5,
+          "windDirectionDeg": 270,
+          "windSpeedKmh": 20.38,
+          "windGustKmh": 37.04,
           "precipitation1hMm": 0.3,
-          "pressureHpa": 1004.5,
+          "pressureHpa": 1003.6,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -1209,12 +1125,12 @@
         "validAt": "2026-12-11T16:00:00Z",
         "validAtLocal": "2026-12-11T17:00:00+01:00",
         "values": {
-          "temperatureC": 2.7,
-          "windDirectionDeg": 272,
+          "temperatureC": 2.6,
+          "windDirectionDeg": 271,
           "windSpeedKmh": 20.38,
-          "windGustKmh": 38.88,
+          "windGustKmh": 37.04,
           "precipitation1hMm": 0.3,
-          "pressureHpa": 1004.8,
+          "pressureHpa": 1004.0,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -1223,12 +1139,12 @@
         "validAt": "2026-12-11T17:00:00Z",
         "validAtLocal": "2026-12-11T18:00:00+01:00",
         "values": {
-          "temperatureC": 2.8,
+          "temperatureC": 2.6,
           "windDirectionDeg": 274,
           "windSpeedKmh": 20.38,
-          "windGustKmh": 37.04,
+          "windGustKmh": 35.17,
           "precipitation1hMm": 0.3,
-          "pressureHpa": 1005.4,
+          "pressureHpa": 1004.4,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -1237,12 +1153,12 @@
         "validAt": "2026-12-11T18:00:00Z",
         "validAtLocal": "2026-12-11T19:00:00+01:00",
         "values": {
-          "temperatureC": 2.8,
-          "windDirectionDeg": 278,
+          "temperatureC": 2.6,
+          "windDirectionDeg": 277,
           "windSpeedKmh": 20.38,
-          "windGustKmh": 37.04,
+          "windGustKmh": 35.17,
           "precipitation1hMm": 0.2,
-          "pressureHpa": 1005.7,
+          "pressureHpa": 1005.1,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -1251,12 +1167,12 @@
         "validAt": "2026-12-11T19:00:00Z",
         "validAtLocal": "2026-12-11T20:00:00+01:00",
         "values": {
-          "temperatureC": 2.3,
-          "windDirectionDeg": 278,
-          "windSpeedKmh": 20.38,
+          "temperatureC": 2.1,
+          "windDirectionDeg": 277,
+          "windSpeedKmh": 18.5,
           "windGustKmh": 35.17,
           "precipitation1hMm": 0.2,
-          "pressureHpa": 1006.3,
+          "pressureHpa": 1005.7,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -1265,12 +1181,12 @@
         "validAt": "2026-12-11T20:00:00Z",
         "validAtLocal": "2026-12-11T21:00:00+01:00",
         "values": {
-          "temperatureC": 2.2,
-          "windDirectionDeg": 279,
+          "temperatureC": 2.1,
+          "windDirectionDeg": 282,
           "windSpeedKmh": 18.5,
-          "windGustKmh": 33.34,
-          "precipitation1hMm": 0.3,
-          "pressureHpa": 1006.9,
+          "windGustKmh": 35.17,
+          "precipitation1hMm": 0.2,
+          "pressureHpa": 1006.2,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -1279,12 +1195,12 @@
         "validAt": "2026-12-11T21:00:00Z",
         "validAtLocal": "2026-12-11T22:00:00+01:00",
         "values": {
-          "temperatureC": 2.2,
+          "temperatureC": 2.1,
           "windDirectionDeg": 280,
           "windSpeedKmh": 18.5,
           "windGustKmh": 33.34,
           "precipitation1hMm": 0.2,
-          "pressureHpa": 1007.6,
+          "pressureHpa": 1006.8,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -1293,12 +1209,12 @@
         "validAt": "2026-12-11T22:00:00Z",
         "validAtLocal": "2026-12-11T23:00:00+01:00",
         "values": {
-          "temperatureC": 1.9,
-          "windDirectionDeg": 281,
-          "windSpeedKmh": 16.67,
-          "windGustKmh": 31.5,
-          "precipitation1hMm": 0.2,
-          "pressureHpa": 1008.1,
+          "temperatureC": 1.8,
+          "windDirectionDeg": 285,
+          "windSpeedKmh": 18.5,
+          "windGustKmh": 33.34,
+          "precipitation1hMm": 0.1,
+          "pressureHpa": 1007.4,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -1307,12 +1223,12 @@
         "validAt": "2026-12-11T23:00:00Z",
         "validAtLocal": "2026-12-12T00:00:00+01:00",
         "values": {
-          "temperatureC": 1.9,
-          "windDirectionDeg": 280,
-          "windSpeedKmh": 16.67,
-          "windGustKmh": 29.63,
+          "temperatureC": 1.7,
+          "windDirectionDeg": 288,
+          "windSpeedKmh": 18.5,
+          "windGustKmh": 31.5,
           "precipitation1hMm": 0.1,
-          "pressureHpa": 1008.7,
+          "pressureHpa": 1007.6,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -1321,12 +1237,12 @@
         "validAt": "2026-12-12T00:00:00Z",
         "validAtLocal": "2026-12-12T01:00:00+01:00",
         "values": {
-          "temperatureC": 1.7,
-          "windDirectionDeg": 281,
-          "windSpeedKmh": 16.67,
-          "windGustKmh": 29.63,
+          "temperatureC": 1.4,
+          "windDirectionDeg": 285,
+          "windSpeedKmh": 18.5,
+          "windGustKmh": 31.5,
           "precipitation1hMm": 0.1,
-          "pressureHpa": 1009.4,
+          "pressureHpa": 1008.3,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -1335,12 +1251,12 @@
         "validAt": "2026-12-12T01:00:00Z",
         "validAtLocal": "2026-12-12T02:00:00+01:00",
         "values": {
-          "temperatureC": 1.6,
-          "windDirectionDeg": 283,
-          "windSpeedKmh": 16.67,
-          "windGustKmh": 29.63,
-          "precipitation1hMm": 0.1,
-          "pressureHpa": 1010.0,
+          "temperatureC": 1.4,
+          "windDirectionDeg": 288,
+          "windSpeedKmh": 18.5,
+          "windGustKmh": 31.5,
+          "precipitation1hMm": 0.2,
+          "pressureHpa": 1009.2,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -1349,12 +1265,12 @@
         "validAt": "2026-12-12T02:00:00Z",
         "validAtLocal": "2026-12-12T03:00:00+01:00",
         "values": {
-          "temperatureC": 1.6,
-          "windDirectionDeg": 289,
-          "windSpeedKmh": 16.67,
-          "windGustKmh": 29.63,
-          "precipitation1hMm": 0.1,
-          "pressureHpa": 1010.3,
+          "temperatureC": 1.3,
+          "windDirectionDeg": 290,
+          "windSpeedKmh": 20.38,
+          "windGustKmh": 33.34,
+          "precipitation1hMm": 0.2,
+          "pressureHpa": 1009.3,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -1363,12 +1279,12 @@
         "validAt": "2026-12-12T03:00:00Z",
         "validAtLocal": "2026-12-12T04:00:00+01:00",
         "values": {
-          "temperatureC": 1.5,
-          "windDirectionDeg": 288,
-          "windSpeedKmh": 16.67,
-          "windGustKmh": 29.63,
-          "precipitation1hMm": 0.1,
-          "pressureHpa": 1010.7,
+          "temperatureC": 1.3,
+          "windDirectionDeg": 294,
+          "windSpeedKmh": 20.38,
+          "windGustKmh": 33.34,
+          "precipitation1hMm": 0.2,
+          "pressureHpa": 1009.2,
           "weatherCode": 68,
           "weatherSymbol": "rain"
         }
@@ -1377,26 +1293,26 @@
         "validAt": "2026-12-12T04:00:00Z",
         "validAtLocal": "2026-12-12T05:00:00+01:00",
         "values": {
-          "temperatureC": 1.4,
-          "windDirectionDeg": 290,
-          "windSpeedKmh": 18.5,
-          "windGustKmh": 29.63,
+          "temperatureC": 1.1,
+          "windDirectionDeg": 296,
+          "windSpeedKmh": 20.38,
+          "windGustKmh": 33.34,
           "precipitation1hMm": 0.1,
-          "pressureHpa": 1011.2,
-          "weatherCode": 61,
-          "weatherSymbol": "rain"
+          "pressureHpa": 1009.8,
+          "weatherCode": 71,
+          "weatherSymbol": "snow"
         }
       },
       {
         "validAt": "2026-12-12T05:00:00Z",
         "validAtLocal": "2026-12-12T06:00:00+01:00",
         "values": {
-          "temperatureC": 1.4,
-          "windDirectionDeg": 293,
-          "windSpeedKmh": 18.5,
-          "windGustKmh": 29.63,
+          "temperatureC": 0.9,
+          "windDirectionDeg": 295,
+          "windSpeedKmh": 20.38,
+          "windGustKmh": 35.17,
           "precipitation1hMm": 0.1,
-          "pressureHpa": 1012.1,
+          "pressureHpa": 1010.8,
           "weatherCode": 68,
           "weatherSymbol": "rain"
         }
@@ -1405,26 +1321,26 @@
         "validAt": "2026-12-12T06:00:00Z",
         "validAtLocal": "2026-12-12T07:00:00+01:00",
         "values": {
-          "temperatureC": 1.1,
-          "windDirectionDeg": 293,
-          "windSpeedKmh": 18.5,
-          "windGustKmh": 29.63,
+          "temperatureC": 0.7,
+          "windDirectionDeg": 294,
+          "windSpeedKmh": 20.38,
+          "windGustKmh": 33.34,
           "precipitation1hMm": 0.1,
-          "pressureHpa": 1012.5,
-          "weatherCode": 68,
-          "weatherSymbol": "rain"
+          "pressureHpa": 1011.4,
+          "weatherCode": 71,
+          "weatherSymbol": "snow"
         }
       },
       {
         "validAt": "2026-12-12T07:00:00Z",
         "validAtLocal": "2026-12-12T08:00:00+01:00",
         "values": {
-          "temperatureC": 0.9,
-          "windDirectionDeg": 294,
-          "windSpeedKmh": 18.5,
-          "windGustKmh": 29.63,
+          "temperatureC": 0.5,
+          "windDirectionDeg": 292,
+          "windSpeedKmh": 20.38,
+          "windGustKmh": 33.34,
           "precipitation1hMm": 0.1,
-          "pressureHpa": 1013.2,
+          "pressureHpa": 1012.2,
           "weatherCode": 71,
           "weatherSymbol": "snow"
         }
@@ -1433,12 +1349,12 @@
         "validAt": "2026-12-12T08:00:00Z",
         "validAtLocal": "2026-12-12T09:00:00+01:00",
         "values": {
-          "temperatureC": 0.8,
+          "temperatureC": 0.5,
           "windDirectionDeg": 292,
-          "windSpeedKmh": 18.5,
-          "windGustKmh": 31.5,
+          "windSpeedKmh": 20.38,
+          "windGustKmh": 33.34,
           "precipitation1hMm": 0.1,
-          "pressureHpa": 1013.9,
+          "pressureHpa": 1013.1,
           "weatherCode": 71,
           "weatherSymbol": "snow"
         }
@@ -1447,12 +1363,12 @@
         "validAt": "2026-12-12T09:00:00Z",
         "validAtLocal": "2026-12-12T10:00:00+01:00",
         "values": {
-          "temperatureC": 0.8,
+          "temperatureC": 0.5,
           "windDirectionDeg": 293,
-          "windSpeedKmh": 18.5,
-          "windGustKmh": 31.5,
+          "windSpeedKmh": 20.38,
+          "windGustKmh": 33.34,
           "precipitation1hMm": 0.1,
-          "pressureHpa": 1014.6,
+          "pressureHpa": 1013.9,
           "weatherCode": 71,
           "weatherSymbol": "snow"
         }
@@ -1461,12 +1377,12 @@
         "validAt": "2026-12-12T10:00:00Z",
         "validAtLocal": "2026-12-12T11:00:00+01:00",
         "values": {
-          "temperatureC": 0.6,
-          "windDirectionDeg": 294,
-          "windSpeedKmh": 18.5,
-          "windGustKmh": 31.5,
+          "temperatureC": 0.5,
+          "windDirectionDeg": 292,
+          "windSpeedKmh": 20.38,
+          "windGustKmh": 33.34,
           "precipitation1hMm": 0.1,
-          "pressureHpa": 1015.1,
+          "pressureHpa": 1014.5,
           "weatherCode": 71,
           "weatherSymbol": "snow"
         }
@@ -1475,12 +1391,12 @@
         "validAt": "2026-12-12T11:00:00Z",
         "validAtLocal": "2026-12-12T12:00:00+01:00",
         "values": {
-          "temperatureC": 0.8,
-          "windDirectionDeg": 294,
-          "windSpeedKmh": 18.5,
-          "windGustKmh": 31.5,
+          "temperatureC": 0.6,
+          "windDirectionDeg": 291,
+          "windSpeedKmh": 20.38,
+          "windGustKmh": 33.34,
           "precipitation1hMm": 0.1,
-          "pressureHpa": 1015.4,
+          "pressureHpa": 1015.0,
           "weatherCode": 71,
           "weatherSymbol": "snow"
         }
@@ -1489,12 +1405,12 @@
         "validAt": "2026-12-12T12:00:00Z",
         "validAtLocal": "2026-12-12T13:00:00+01:00",
         "values": {
-          "temperatureC": 1.0,
-          "windDirectionDeg": 294,
+          "temperatureC": 0.7,
+          "windDirectionDeg": 290,
           "windSpeedKmh": 20.38,
           "windGustKmh": 33.34,
           "precipitation1hMm": 0.1,
-          "pressureHpa": 1015.6,
+          "pressureHpa": 1015.2,
           "weatherCode": 71,
           "weatherSymbol": "snow"
         }
@@ -1503,12 +1419,12 @@
         "validAt": "2026-12-12T13:00:00Z",
         "validAtLocal": "2026-12-12T14:00:00+01:00",
         "values": {
-          "temperatureC": 1.0,
-          "windDirectionDeg": 294,
+          "temperatureC": 0.8,
+          "windDirectionDeg": 287,
           "windSpeedKmh": 18.5,
           "windGustKmh": 31.5,
           "precipitation1hMm": 0.1,
-          "pressureHpa": 1015.6,
+          "pressureHpa": 1015.3,
           "weatherCode": 71,
           "weatherSymbol": "snow"
         }
@@ -1517,12 +1433,12 @@
         "validAt": "2026-12-12T14:00:00Z",
         "validAtLocal": "2026-12-12T15:00:00+01:00",
         "values": {
-          "temperatureC": 0.8,
-          "windDirectionDeg": 292,
-          "windSpeedKmh": 16.67,
+          "temperatureC": 0.6,
+          "windDirectionDeg": 287,
+          "windSpeedKmh": 18.5,
           "windGustKmh": 31.5,
           "precipitation1hMm": 0.1,
-          "pressureHpa": 1016.1,
+          "pressureHpa": 1015.2,
           "weatherCode": 71,
           "weatherSymbol": "snow"
         }
@@ -1531,12 +1447,12 @@
         "validAt": "2026-12-12T15:00:00Z",
         "validAtLocal": "2026-12-12T16:00:00+01:00",
         "values": {
-          "temperatureC": 1.1,
-          "windDirectionDeg": 288,
+          "temperatureC": 0.4,
+          "windDirectionDeg": 283,
           "windSpeedKmh": 16.67,
           "windGustKmh": 27.79,
           "precipitation1hMm": 0.1,
-          "pressureHpa": 1016.4,
+          "pressureHpa": 1015.5,
           "weatherCode": 71,
           "weatherSymbol": "snow"
         }
@@ -1545,12 +1461,12 @@
         "validAt": "2026-12-12T16:00:00Z",
         "validAtLocal": "2026-12-12T17:00:00+01:00",
         "values": {
-          "temperatureC": 1.0,
-          "windDirectionDeg": 282,
+          "temperatureC": 0.6,
+          "windDirectionDeg": 277,
           "windSpeedKmh": 14.83,
           "windGustKmh": 25.92,
-          "precipitation1hMm": 0.2,
-          "pressureHpa": 1016.6,
+          "precipitation1hMm": 0.1,
+          "pressureHpa": 1015.8,
           "weatherCode": 71,
           "weatherSymbol": "snow"
         }
@@ -1559,12 +1475,12 @@
         "validAt": "2026-12-12T17:00:00Z",
         "validAtLocal": "2026-12-12T18:00:00+01:00",
         "values": {
-          "temperatureC": 0.9,
-          "windDirectionDeg": 279,
+          "temperatureC": 0.7,
+          "windDirectionDeg": 274,
           "windSpeedKmh": 14.83,
           "windGustKmh": 24.08,
           "precipitation1hMm": 0.1,
-          "pressureHpa": 1016.7,
+          "pressureHpa": 1015.5,
           "weatherCode": 71,
           "weatherSymbol": "snow"
         }
@@ -1573,12 +1489,12 @@
         "validAt": "2026-12-12T18:00:00Z",
         "validAtLocal": "2026-12-12T19:00:00+01:00",
         "values": {
-          "temperatureC": 1.0,
-          "windDirectionDeg": 277,
+          "temperatureC": 0.5,
+          "windDirectionDeg": 274,
           "windSpeedKmh": 14.83,
           "windGustKmh": 24.08,
           "precipitation1hMm": 0.2,
-          "pressureHpa": 1017.1,
+          "pressureHpa": 1016.2,
           "weatherCode": 71,
           "weatherSymbol": "snow"
         }
@@ -1587,12 +1503,12 @@
         "validAt": "2026-12-12T19:00:00Z",
         "validAtLocal": "2026-12-12T20:00:00+01:00",
         "values": {
-          "temperatureC": 1.0,
-          "windDirectionDeg": 276,
+          "temperatureC": 0.5,
+          "windDirectionDeg": 271,
           "windSpeedKmh": 14.83,
           "windGustKmh": 24.08,
           "precipitation1hMm": 0.1,
-          "pressureHpa": 1016.7,
+          "pressureHpa": 1016.1,
           "weatherCode": 71,
           "weatherSymbol": "snow"
         }
@@ -1601,12 +1517,12 @@
         "validAt": "2026-12-12T20:00:00Z",
         "validAtLocal": "2026-12-12T21:00:00+01:00",
         "values": {
-          "temperatureC": 0.8,
-          "windDirectionDeg": 275,
+          "temperatureC": 0.4,
+          "windDirectionDeg": 272,
           "windSpeedKmh": 14.83,
-          "windGustKmh": 24.08,
+          "windGustKmh": 22.21,
           "precipitation1hMm": 0.1,
-          "pressureHpa": 1016.8,
+          "pressureHpa": 1016.1,
           "weatherCode": 71,
           "weatherSymbol": "snow"
         }
@@ -1615,12 +1531,12 @@
         "validAt": "2026-12-12T21:00:00Z",
         "validAtLocal": "2026-12-12T22:00:00+01:00",
         "values": {
-          "temperatureC": 0.8,
-          "windDirectionDeg": 268,
+          "temperatureC": 0.3,
+          "windDirectionDeg": 265,
           "windSpeedKmh": 14.83,
-          "windGustKmh": 24.08,
+          "windGustKmh": 22.21,
           "precipitation1hMm": 0.1,
-          "pressureHpa": 1017.1,
+          "pressureHpa": 1016.4,
           "weatherCode": 71,
           "weatherSymbol": "snow"
         }
@@ -1629,138 +1545,138 @@
         "validAt": "2026-12-12T22:00:00Z",
         "validAtLocal": "2026-12-12T23:00:00+01:00",
         "values": {
-          "temperatureC": 0.5,
+          "temperatureC": 0.2,
           "windDirectionDeg": 268,
           "windSpeedKmh": 14.83,
           "windGustKmh": 24.08,
           "precipitation1hMm": 0.1,
-          "pressureHpa": 1017.6,
-          "weatherCode": 68,
-          "weatherSymbol": "rain"
+          "pressureHpa": 1016.7,
+          "weatherCode": 71,
+          "weatherSymbol": "snow"
         }
       },
       {
         "validAt": "2026-12-12T23:00:00Z",
         "validAtLocal": "2026-12-13T00:00:00+01:00",
         "values": {
-          "temperatureC": 0.3,
+          "temperatureC": 0.1,
           "windDirectionDeg": 269,
-          "windSpeedKmh": 12.96,
+          "windSpeedKmh": 14.83,
           "windGustKmh": 22.21,
-          "precipitation1hMm": 0.1,
-          "pressureHpa": 1017.5,
-          "weatherCode": 68,
-          "weatherSymbol": "rain"
+          "precipitation1hMm": 0.2,
+          "pressureHpa": 1016.7,
+          "weatherCode": 71,
+          "weatherSymbol": "snow"
         }
       },
       {
         "validAt": "2026-12-13T00:00:00Z",
         "validAtLocal": "2026-12-13T01:00:00+01:00",
         "values": {
-          "temperatureC": 0.2,
-          "windDirectionDeg": 270,
+          "temperatureC": 0.0,
+          "windDirectionDeg": 269,
           "windSpeedKmh": 14.83,
           "windGustKmh": 24.08,
-          "precipitation1hMm": 0.1,
-          "pressureHpa": 1017.4,
-          "weatherCode": 68,
-          "weatherSymbol": "rain"
+          "precipitation1hMm": 0.2,
+          "pressureHpa": 1017.0,
+          "weatherCode": 71,
+          "weatherSymbol": "snow"
         }
       },
       {
         "validAt": "2026-12-13T01:00:00Z",
         "validAtLocal": "2026-12-13T02:00:00+01:00",
         "values": {
-          "temperatureC": 0.1,
+          "temperatureC": -0.1,
           "windDirectionDeg": 271,
-          "windSpeedKmh": 14.83,
+          "windSpeedKmh": 12.96,
           "windGustKmh": 22.21,
-          "precipitation1hMm": 0.2,
-          "pressureHpa": 1017.6,
-          "weatherCode": 68,
-          "weatherSymbol": "rain"
+          "precipitation1hMm": 0.1,
+          "pressureHpa": 1017.2,
+          "weatherCode": 71,
+          "weatherSymbol": "snow"
         }
       },
       {
         "validAt": "2026-12-13T02:00:00Z",
         "validAtLocal": "2026-12-13T03:00:00+01:00",
         "values": {
-          "temperatureC": 0.1,
-          "windDirectionDeg": 269,
+          "temperatureC": -0.3,
+          "windDirectionDeg": 274,
           "windSpeedKmh": 14.83,
-          "windGustKmh": 24.08,
-          "precipitation1hMm": 0.2,
-          "pressureHpa": 1017.5,
-          "weatherCode": 68,
-          "weatherSymbol": "rain"
+          "windGustKmh": 22.21,
+          "precipitation1hMm": 0.1,
+          "pressureHpa": 1017.3,
+          "weatherCode": 71,
+          "weatherSymbol": "snow"
         }
       },
       {
         "validAt": "2026-12-13T03:00:00Z",
         "validAtLocal": "2026-12-13T04:00:00+01:00",
         "values": {
-          "temperatureC": 0.0,
-          "windDirectionDeg": 268,
-          "windSpeedKmh": 12.96,
+          "temperatureC": -0.4,
+          "windDirectionDeg": 269,
+          "windSpeedKmh": 14.83,
           "windGustKmh": 22.21,
-          "precipitation1hMm": 0.2,
-          "pressureHpa": 1017.5,
-          "weatherCode": 68,
-          "weatherSymbol": "rain"
+          "precipitation1hMm": 0.1,
+          "pressureHpa": 1017.4,
+          "weatherCode": 71,
+          "weatherSymbol": "snow"
         }
       },
       {
         "validAt": "2026-12-13T04:00:00Z",
         "validAtLocal": "2026-12-13T05:00:00+01:00",
         "values": {
-          "temperatureC": 0.0,
-          "windDirectionDeg": 264,
-          "windSpeedKmh": 12.96,
+          "temperatureC": -0.4,
+          "windDirectionDeg": 271,
+          "windSpeedKmh": 14.83,
           "windGustKmh": 22.21,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1017.2,
-          "weatherCode": 68,
-          "weatherSymbol": "rain"
+          "precipitation1hMm": 0.1,
+          "pressureHpa": 1016.9,
+          "weatherCode": 71,
+          "weatherSymbol": "snow"
         }
       },
       {
         "validAt": "2026-12-13T05:00:00Z",
         "validAtLocal": "2026-12-13T06:00:00+01:00",
         "values": {
-          "temperatureC": 0.1,
-          "windDirectionDeg": 262,
+          "temperatureC": -0.3,
+          "windDirectionDeg": 268,
           "windSpeedKmh": 12.96,
           "windGustKmh": 22.21,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1017.4,
-          "weatherCode": 68,
-          "weatherSymbol": "rain"
+          "precipitation1hMm": 0.1,
+          "pressureHpa": 1016.8,
+          "weatherCode": 71,
+          "weatherSymbol": "snow"
         }
       },
       {
         "validAt": "2026-12-13T06:00:00Z",
         "validAtLocal": "2026-12-13T07:00:00+01:00",
         "values": {
-          "temperatureC": 0.0,
-          "windDirectionDeg": 252,
+          "temperatureC": -0.4,
+          "windDirectionDeg": 264,
           "windSpeedKmh": 12.96,
           "windGustKmh": 22.21,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1017.1,
-          "weatherCode": 68,
-          "weatherSymbol": "rain"
+          "precipitation1hMm": 0.1,
+          "pressureHpa": 1017.2,
+          "weatherCode": 71,
+          "weatherSymbol": "snow"
         }
       },
       {
         "validAt": "2026-12-13T07:00:00Z",
         "validAtLocal": "2026-12-13T08:00:00+01:00",
         "values": {
-          "temperatureC": 0.1,
-          "windDirectionDeg": 248,
+          "temperatureC": -0.5,
+          "windDirectionDeg": 257,
           "windSpeedKmh": 12.96,
           "windGustKmh": 22.21,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1016.9,
+          "precipitation1hMm": 0.1,
+          "pressureHpa": 1017.4,
           "weatherCode": 71,
           "weatherSymbol": "snow"
         }
@@ -1769,28 +1685,28 @@
         "validAt": "2026-12-13T08:00:00Z",
         "validAtLocal": "2026-12-13T09:00:00+01:00",
         "values": {
-          "temperatureC": 0.5,
-          "windDirectionDeg": 247,
+          "temperatureC": 0.1,
+          "windDirectionDeg": 261,
           "windSpeedKmh": 12.96,
           "windGustKmh": 20.38,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1016.9,
-          "weatherCode": 68,
-          "weatherSymbol": "rain"
+          "precipitation1hMm": 0.1,
+          "pressureHpa": 1017.8,
+          "weatherCode": 71,
+          "weatherSymbol": "snow"
         }
       },
       {
         "validAt": "2026-12-13T09:00:00Z",
         "validAtLocal": "2026-12-13T10:00:00+01:00",
         "values": {
-          "temperatureC": 0.8,
-          "windDirectionDeg": 245,
+          "temperatureC": 0.7,
+          "windDirectionDeg": 261,
           "windSpeedKmh": 11.12,
-          "windGustKmh": 20.38,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1016.5,
-          "weatherCode": 68,
-          "weatherSymbol": "rain"
+          "windGustKmh": 18.5,
+          "precipitation1hMm": 0.1,
+          "pressureHpa": 1017.8,
+          "weatherCode": 71,
+          "weatherSymbol": "snow"
         }
       },
       {
@@ -1798,68 +1714,68 @@
         "validAtLocal": "2026-12-13T11:00:00+01:00",
         "values": {
           "temperatureC": 1.0,
-          "windDirectionDeg": 245,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 20.38,
-          "precipitation1hMm": 0.2,
-          "pressureHpa": 1016.2,
-          "weatherCode": 68,
-          "weatherSymbol": "rain"
+          "windDirectionDeg": 261,
+          "windSpeedKmh": 12.96,
+          "windGustKmh": 18.5,
+          "precipitation1hMm": 0.1,
+          "pressureHpa": 1017.3,
+          "weatherCode": 71,
+          "weatherSymbol": "snow"
         }
       },
       {
         "validAt": "2026-12-13T11:00:00Z",
         "validAtLocal": "2026-12-13T12:00:00+01:00",
         "values": {
-          "temperatureC": 1.4,
-          "windDirectionDeg": 246,
+          "temperatureC": 1.3,
+          "windDirectionDeg": 262,
           "windSpeedKmh": 11.12,
-          "windGustKmh": 20.38,
-          "precipitation1hMm": 0.2,
-          "pressureHpa": 1015.9,
-          "weatherCode": 61,
-          "weatherSymbol": "rain"
+          "windGustKmh": 18.5,
+          "precipitation1hMm": 0.1,
+          "pressureHpa": 1017.3,
+          "weatherCode": 71,
+          "weatherSymbol": "snow"
         }
       },
       {
         "validAt": "2026-12-13T12:00:00Z",
         "validAtLocal": "2026-12-13T13:00:00+01:00",
         "values": {
-          "temperatureC": 1.6,
-          "windDirectionDeg": 238,
+          "temperatureC": 1.4,
+          "windDirectionDeg": 255,
           "windSpeedKmh": 11.12,
-          "windGustKmh": 20.38,
-          "precipitation1hMm": 0.2,
-          "pressureHpa": 1014.5,
-          "weatherCode": 61,
-          "weatherSymbol": "rain"
+          "windGustKmh": 18.5,
+          "precipitation1hMm": 0.1,
+          "pressureHpa": 1016.2,
+          "weatherCode": 71,
+          "weatherSymbol": "snow"
         }
       },
       {
         "validAt": "2026-12-13T13:00:00Z",
         "validAtLocal": "2026-12-13T14:00:00+01:00",
         "values": {
-          "temperatureC": 1.7,
-          "windDirectionDeg": 237,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 20.38,
-          "precipitation1hMm": 0.1,
-          "pressureHpa": 1013.7,
-          "weatherCode": 68,
-          "weatherSymbol": "rain"
+          "temperatureC": 1.2,
+          "windDirectionDeg": 256,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 18.5,
+          "precipitation1hMm": 0.2,
+          "pressureHpa": 1016.1,
+          "weatherCode": 71,
+          "weatherSymbol": "snow"
         }
       },
       {
         "validAt": "2026-12-13T14:00:00Z",
         "validAtLocal": "2026-12-13T15:00:00+01:00",
         "values": {
-          "temperatureC": 1.7,
-          "windDirectionDeg": 232,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 18.5,
-          "precipitation1hMm": 0.1,
-          "pressureHpa": 1013.1,
-          "weatherCode": 61,
+          "temperatureC": 1.1,
+          "windDirectionDeg": 247,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 16.67,
+          "precipitation1hMm": 0.2,
+          "pressureHpa": 1015.3,
+          "weatherCode": 68,
           "weatherSymbol": "rain"
         }
       },
@@ -1867,13 +1783,13 @@
         "validAt": "2026-12-13T15:00:00Z",
         "validAtLocal": "2026-12-13T16:00:00+01:00",
         "values": {
-          "temperatureC": 1.2,
-          "windDirectionDeg": 222,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 18.5,
+          "temperatureC": 0.7,
+          "windDirectionDeg": 240,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 16.67,
           "precipitation1hMm": 0.1,
-          "pressureHpa": 1012.1,
-          "weatherCode": 61,
+          "pressureHpa": 1014.8,
+          "weatherCode": 68,
           "weatherSymbol": "rain"
         }
       },
@@ -1881,13 +1797,13 @@
         "validAt": "2026-12-13T16:00:00Z",
         "validAtLocal": "2026-12-13T17:00:00+01:00",
         "values": {
-          "temperatureC": 1.0,
-          "windDirectionDeg": 207,
+          "temperatureC": 0.6,
+          "windDirectionDeg": 228,
           "windSpeedKmh": 9.25,
-          "windGustKmh": 18.5,
+          "windGustKmh": 14.83,
           "precipitation1hMm": 0.2,
-          "pressureHpa": 1012.0,
-          "weatherCode": 61,
+          "pressureHpa": 1015.2,
+          "weatherCode": 68,
           "weatherSymbol": "rain"
         }
       },
@@ -1895,13 +1811,13 @@
         "validAt": "2026-12-13T17:00:00Z",
         "validAtLocal": "2026-12-13T18:00:00+01:00",
         "values": {
-          "temperatureC": 1.0,
-          "windDirectionDeg": 197,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 18.5,
-          "precipitation1hMm": 0.3,
-          "pressureHpa": 1011.7,
-          "weatherCode": 61,
+          "temperatureC": 0.5,
+          "windDirectionDeg": 223,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 14.83,
+          "precipitation1hMm": 0.2,
+          "pressureHpa": 1014.2,
+          "weatherCode": 68,
           "weatherSymbol": "rain"
         }
       },
@@ -1909,13 +1825,13 @@
         "validAt": "2026-12-13T18:00:00Z",
         "validAtLocal": "2026-12-13T19:00:00+01:00",
         "values": {
-          "temperatureC": 1.0,
-          "windDirectionDeg": 205,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 18.5,
+          "temperatureC": 0.5,
+          "windDirectionDeg": 218,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 14.83,
           "precipitation1hMm": 0.3,
-          "pressureHpa": 1011.9,
-          "weatherCode": 61,
+          "pressureHpa": 1014.1,
+          "weatherCode": 68,
           "weatherSymbol": "rain"
         }
       },
@@ -1923,13 +1839,13 @@
         "validAt": "2026-12-13T19:00:00Z",
         "validAtLocal": "2026-12-13T20:00:00+01:00",
         "values": {
-          "temperatureC": 1.0,
-          "windDirectionDeg": 204,
+          "temperatureC": 0.2,
+          "windDirectionDeg": 217,
           "windSpeedKmh": 9.25,
-          "windGustKmh": 16.67,
-          "precipitation1hMm": 0.3,
-          "pressureHpa": 1012.0,
-          "weatherCode": 61,
+          "windGustKmh": 14.83,
+          "precipitation1hMm": 0.4,
+          "pressureHpa": 1014.3,
+          "weatherCode": 68,
           "weatherSymbol": "rain"
         }
       },
@@ -1937,13 +1853,13 @@
         "validAt": "2026-12-13T20:00:00Z",
         "validAtLocal": "2026-12-13T21:00:00+01:00",
         "values": {
-          "temperatureC": 0.7,
-          "windDirectionDeg": 204,
-          "windSpeedKmh": 9.25,
-          "windGustKmh": 16.67,
+          "temperatureC": -0.2,
+          "windDirectionDeg": 222,
+          "windSpeedKmh": 7.42,
+          "windGustKmh": 14.83,
           "precipitation1hMm": 0.4,
-          "pressureHpa": 1011.5,
-          "weatherCode": 61,
+          "pressureHpa": 1014.4,
+          "weatherCode": 68,
           "weatherSymbol": "rain"
         }
       },
@@ -1951,13 +1867,13 @@
         "validAt": "2026-12-13T21:00:00Z",
         "validAtLocal": "2026-12-13T22:00:00+01:00",
         "values": {
-          "temperatureC": 0.7,
-          "windDirectionDeg": 208,
-          "windSpeedKmh": 9.25,
-          "windGustKmh": 16.67,
-          "precipitation1hMm": 0.2,
-          "pressureHpa": 1010.9,
-          "weatherCode": 61,
+          "temperatureC": -0.2,
+          "windDirectionDeg": 222,
+          "windSpeedKmh": 7.42,
+          "windGustKmh": 14.83,
+          "precipitation1hMm": 0.3,
+          "pressureHpa": 1014.1,
+          "weatherCode": 68,
           "weatherSymbol": "rain"
         }
       },
@@ -1965,83 +1881,83 @@
         "validAt": "2026-12-13T22:00:00Z",
         "validAtLocal": "2026-12-13T23:00:00+01:00",
         "values": {
-          "temperatureC": 0.9,
-          "windDirectionDeg": 202,
-          "windSpeedKmh": 9.25,
-          "windGustKmh": 16.67,
-          "precipitation1hMm": 0.2,
-          "pressureHpa": 1011.5,
-          "weatherCode": 61,
-          "weatherSymbol": "rain"
+          "temperatureC": -0.1,
+          "windDirectionDeg": 206,
+          "windSpeedKmh": 7.42,
+          "windGustKmh": 14.83,
+          "precipitation1hMm": 0.3,
+          "pressureHpa": 1014.4,
+          "weatherCode": 71,
+          "weatherSymbol": "snow"
         }
       },
       {
         "validAt": "2026-12-13T23:00:00Z",
         "validAtLocal": "2026-12-14T00:00:00+01:00",
         "values": {
-          "temperatureC": 0.9,
-          "windDirectionDeg": 221,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 18.5,
+          "temperatureC": 0.0,
+          "windDirectionDeg": 236,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 14.83,
           "precipitation1hMm": 0.3,
-          "pressureHpa": 1011.2,
-          "weatherCode": 61,
-          "weatherSymbol": "rain"
+          "pressureHpa": 1014.2,
+          "weatherCode": 71,
+          "weatherSymbol": "snow"
         }
       },
       {
         "validAt": "2026-12-14T00:00:00Z",
         "validAtLocal": "2026-12-14T01:00:00+01:00",
         "values": {
-          "temperatureC": 0.7,
-          "windDirectionDeg": 227,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 18.5,
+          "temperatureC": -0.4,
+          "windDirectionDeg": 235,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 14.83,
           "precipitation1hMm": 0.2,
-          "pressureHpa": 1012.0,
-          "weatherCode": 68,
-          "weatherSymbol": "rain"
+          "pressureHpa": 1014.0,
+          "weatherCode": 71,
+          "weatherSymbol": "snow"
         }
       },
       {
         "validAt": "2026-12-14T01:00:00Z",
         "validAtLocal": "2026-12-14T02:00:00+01:00",
         "values": {
-          "temperatureC": 0.8,
-          "windDirectionDeg": 230,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 20.38,
-          "precipitation1hMm": 0.3,
-          "pressureHpa": 1011.6,
-          "weatherCode": 68,
-          "weatherSymbol": "rain"
+          "temperatureC": -0.5,
+          "windDirectionDeg": 238,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 14.83,
+          "precipitation1hMm": 0.2,
+          "pressureHpa": 1014.0,
+          "weatherCode": 71,
+          "weatherSymbol": "snow"
         }
       },
       {
         "validAt": "2026-12-14T02:00:00Z",
         "validAtLocal": "2026-12-14T03:00:00+01:00",
         "values": {
-          "temperatureC": 1.0,
-          "windDirectionDeg": 231,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 20.38,
+          "temperatureC": -0.5,
+          "windDirectionDeg": 267,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 14.83,
           "precipitation1hMm": 0.2,
-          "pressureHpa": 1011.3,
-          "weatherCode": 68,
-          "weatherSymbol": "rain"
+          "pressureHpa": 1014.2,
+          "weatherCode": 71,
+          "weatherSymbol": "snow"
         }
       },
       {
         "validAt": "2026-12-14T03:00:00Z",
         "validAtLocal": "2026-12-14T04:00:00+01:00",
         "values": {
-          "temperatureC": 0.9,
-          "windDirectionDeg": 245,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 20.38,
-          "precipitation1hMm": 0.3,
-          "pressureHpa": 1011.8,
-          "weatherCode": 61,
+          "temperatureC": -0.5,
+          "windDirectionDeg": 290,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 16.67,
+          "precipitation1hMm": 0.2,
+          "pressureHpa": 1014.2,
+          "weatherCode": 68,
           "weatherSymbol": "rain"
         }
       },
@@ -2049,12 +1965,12 @@
         "validAt": "2026-12-14T04:00:00Z",
         "validAtLocal": "2026-12-14T05:00:00+01:00",
         "values": {
-          "temperatureC": 0.9,
-          "windDirectionDeg": 241,
-          "windSpeedKmh": 12.96,
-          "windGustKmh": 22.21,
+          "temperatureC": -0.5,
+          "windDirectionDeg": 304,
+          "windSpeedKmh": 11.12,
+          "windGustKmh": 16.67,
           "precipitation1hMm": 0.2,
-          "pressureHpa": 1011.8,
+          "pressureHpa": 1014.5,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -2063,12 +1979,12 @@
         "validAt": "2026-12-14T05:00:00Z",
         "validAtLocal": "2026-12-14T06:00:00+01:00",
         "values": {
-          "temperatureC": 1.1,
-          "windDirectionDeg": 242,
-          "windSpeedKmh": 12.96,
-          "windGustKmh": 22.21,
+          "temperatureC": -0.2,
+          "windDirectionDeg": 273,
+          "windSpeedKmh": 11.12,
+          "windGustKmh": 16.67,
           "precipitation1hMm": 0.2,
-          "pressureHpa": 1012.1,
+          "pressureHpa": 1014.8,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -2077,13 +1993,13 @@
         "validAt": "2026-12-14T06:00:00Z",
         "validAtLocal": "2026-12-14T07:00:00+01:00",
         "values": {
-          "temperatureC": 0.1,
-          "windDirectionDeg": 246,
+          "temperatureC": -0.7,
+          "windDirectionDeg": 292,
           "windSpeedKmh": 12.96,
-          "windGustKmh": 24.08,
+          "windGustKmh": 22.21,
           "precipitation1hMm": 0.2,
-          "pressureHpa": 1012.2,
-          "weatherCode": 61,
+          "pressureHpa": 1015.2,
+          "weatherCode": 68,
           "weatherSymbol": "rain"
         }
       },
@@ -2091,13 +2007,13 @@
         "validAt": "2026-12-14T07:00:00Z",
         "validAtLocal": "2026-12-14T08:00:00+01:00",
         "values": {
-          "temperatureC": 0.7,
-          "windDirectionDeg": 234,
+          "temperatureC": -0.4,
+          "windDirectionDeg": 290,
           "windSpeedKmh": 12.96,
-          "windGustKmh": 24.08,
+          "windGustKmh": 22.21,
           "precipitation1hMm": 0.2,
-          "pressureHpa": 1012.5,
-          "weatherCode": 61,
+          "pressureHpa": 1015.4,
+          "weatherCode": 68,
           "weatherSymbol": "rain"
         }
       },
@@ -2105,41 +2021,41 @@
         "validAt": "2026-12-14T08:00:00Z",
         "validAtLocal": "2026-12-14T09:00:00+01:00",
         "values": {
-          "temperatureC": 1.2,
-          "windDirectionDeg": 241,
+          "temperatureC": -0.3,
+          "windDirectionDeg": 292,
           "windSpeedKmh": 12.96,
-          "windGustKmh": 24.08,
+          "windGustKmh": 22.21,
           "precipitation1hMm": 0.2,
-          "pressureHpa": 1013.3,
-          "weatherCode": 61,
-          "weatherSymbol": "rain"
+          "pressureHpa": 1015.8,
+          "weatherCode": 71,
+          "weatherSymbol": "snow"
         }
       },
       {
         "validAt": "2026-12-14T09:00:00Z",
         "validAtLocal": "2026-12-14T10:00:00+01:00",
         "values": {
-          "temperatureC": 1.6,
-          "windDirectionDeg": 251,
-          "windSpeedKmh": 14.83,
-          "windGustKmh": 24.08,
+          "temperatureC": 0.0,
+          "windDirectionDeg": 297,
+          "windSpeedKmh": 12.96,
+          "windGustKmh": 22.21,
           "precipitation1hMm": 0.2,
-          "pressureHpa": 1013.6,
-          "weatherCode": 61,
-          "weatherSymbol": "rain"
+          "pressureHpa": 1016.3,
+          "weatherCode": 71,
+          "weatherSymbol": "snow"
         }
       },
       {
         "validAt": "2026-12-14T10:00:00Z",
         "validAtLocal": "2026-12-14T11:00:00+01:00",
         "values": {
-          "temperatureC": 2.0,
-          "windDirectionDeg": 242,
-          "windSpeedKmh": 14.83,
-          "windGustKmh": 22.21,
+          "temperatureC": 0.4,
+          "windDirectionDeg": 289,
+          "windSpeedKmh": 12.96,
+          "windGustKmh": 20.38,
           "precipitation1hMm": 0.1,
-          "pressureHpa": 1014.0,
-          "weatherCode": 61,
+          "pressureHpa": 1016.2,
+          "weatherCode": 68,
           "weatherSymbol": "rain"
         }
       },
@@ -2147,13 +2063,13 @@
         "validAt": "2026-12-14T11:00:00Z",
         "validAtLocal": "2026-12-14T12:00:00+01:00",
         "values": {
-          "temperatureC": 2.2,
-          "windDirectionDeg": 259,
-          "windSpeedKmh": 14.83,
-          "windGustKmh": 22.21,
+          "temperatureC": 0.6,
+          "windDirectionDeg": 315,
+          "windSpeedKmh": 12.96,
+          "windGustKmh": 18.5,
           "precipitation1hMm": 0.1,
-          "pressureHpa": 1013.5,
-          "weatherCode": 61,
+          "pressureHpa": 1016.1,
+          "weatherCode": 68,
           "weatherSymbol": "rain"
         }
       },
@@ -2161,13 +2077,13 @@
         "validAt": "2026-12-14T12:00:00Z",
         "validAtLocal": "2026-12-14T13:00:00+01:00",
         "values": {
-          "temperatureC": 2.5,
-          "windDirectionDeg": 271,
-          "windSpeedKmh": 12.96,
-          "windGustKmh": 24.08,
+          "temperatureC": 0.9,
+          "windDirectionDeg": 310,
+          "windSpeedKmh": 11.12,
+          "windGustKmh": 20.38,
           "precipitation1hMm": 0.1,
-          "pressureHpa": 1014.2,
-          "weatherCode": 61,
+          "pressureHpa": 1016.6,
+          "weatherCode": 68,
           "weatherSymbol": "rain"
         }
       },
@@ -2175,13 +2091,13 @@
         "validAt": "2026-12-14T13:00:00Z",
         "validAtLocal": "2026-12-14T14:00:00+01:00",
         "values": {
-          "temperatureC": 2.8,
-          "windDirectionDeg": 269,
-          "windSpeedKmh": 12.96,
-          "windGustKmh": 22.21,
-          "precipitation1hMm": 0.1,
-          "pressureHpa": 1014.3,
-          "weatherCode": 61,
+          "temperatureC": 1.1,
+          "windDirectionDeg": 307,
+          "windSpeedKmh": 11.12,
+          "windGustKmh": 18.5,
+          "precipitation1hMm": 0.3,
+          "pressureHpa": 1017.2,
+          "weatherCode": 68,
           "weatherSymbol": "rain"
         }
       },
@@ -2189,13 +2105,13 @@
         "validAt": "2026-12-14T14:00:00Z",
         "validAtLocal": "2026-12-14T15:00:00+01:00",
         "values": {
-          "temperatureC": 2.7,
-          "windDirectionDeg": 260,
-          "windSpeedKmh": 12.96,
-          "windGustKmh": 22.21,
-          "precipitation1hMm": 0.1,
-          "pressureHpa": 1015.0,
-          "weatherCode": 61,
+          "temperatureC": 1.0,
+          "windDirectionDeg": 299,
+          "windSpeedKmh": 11.12,
+          "windGustKmh": 20.38,
+          "precipitation1hMm": 0.3,
+          "pressureHpa": 1017.6,
+          "weatherCode": 68,
           "weatherSymbol": "rain"
         }
       },
@@ -2203,12 +2119,12 @@
         "validAt": "2026-12-14T15:00:00Z",
         "validAtLocal": "2026-12-14T16:00:00+01:00",
         "values": {
-          "temperatureC": 2.4,
-          "windDirectionDeg": 267,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 22.21,
-          "precipitation1hMm": 0.1,
-          "pressureHpa": 1015.2,
+          "temperatureC": 0.9,
+          "windDirectionDeg": 307,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 16.67,
+          "precipitation1hMm": 0.2,
+          "pressureHpa": 1017.7,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -2217,12 +2133,12 @@
         "validAt": "2026-12-14T16:00:00Z",
         "validAtLocal": "2026-12-14T17:00:00+01:00",
         "values": {
-          "temperatureC": 1.9,
-          "windDirectionDeg": 255,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 20.38,
-          "precipitation1hMm": 0.1,
-          "pressureHpa": 1015.9,
+          "temperatureC": 0.6,
+          "windDirectionDeg": 296,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 16.67,
+          "precipitation1hMm": 0,
+          "pressureHpa": 1018.4,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -2231,12 +2147,12 @@
         "validAt": "2026-12-14T17:00:00Z",
         "validAtLocal": "2026-12-14T18:00:00+01:00",
         "values": {
-          "temperatureC": 1.4,
-          "windDirectionDeg": 251,
+          "temperatureC": 0.1,
+          "windDirectionDeg": 274,
           "windSpeedKmh": 9.25,
-          "windGustKmh": 18.5,
-          "precipitation1hMm": 0.1,
-          "pressureHpa": 1016.1,
+          "windGustKmh": 14.83,
+          "precipitation1hMm": 0,
+          "pressureHpa": 1018.5,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -2245,40 +2161,40 @@
         "validAt": "2026-12-14T18:00:00Z",
         "validAtLocal": "2026-12-14T19:00:00+01:00",
         "values": {
-          "temperatureC": 1.2,
-          "windDirectionDeg": 247,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 18.5,
-          "precipitation1hMm": 0.1,
-          "pressureHpa": 1016.2,
-          "weatherCode": 61,
-          "weatherSymbol": "rain"
+          "temperatureC": -0.1,
+          "windDirectionDeg": 267,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 16.67,
+          "precipitation1hMm": 0,
+          "pressureHpa": 1019.0,
+          "weatherCode": 51,
+          "weatherSymbol": "drizzle"
         }
       },
       {
         "validAt": "2026-12-14T19:00:00Z",
         "validAtLocal": "2026-12-14T20:00:00+01:00",
         "values": {
-          "temperatureC": 0.7,
-          "windDirectionDeg": 250,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 16.67,
+          "temperatureC": -0.3,
+          "windDirectionDeg": 267,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 14.83,
           "precipitation1hMm": 0,
-          "pressureHpa": 1016.5,
-          "weatherCode": 61,
-          "weatherSymbol": "rain"
+          "pressureHpa": 1019.7,
+          "weatherCode": 3,
+          "weatherSymbol": "cloud"
         }
       },
       {
         "validAt": "2026-12-14T20:00:00Z",
         "validAtLocal": "2026-12-14T21:00:00+01:00",
         "values": {
-          "temperatureC": 0.5,
-          "windDirectionDeg": 250,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 16.67,
+          "temperatureC": -0.8,
+          "windDirectionDeg": 272,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 14.83,
           "precipitation1hMm": 0,
-          "pressureHpa": 1016.8,
+          "pressureHpa": 1019.8,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -2287,68 +2203,68 @@
         "validAt": "2026-12-14T21:00:00Z",
         "validAtLocal": "2026-12-14T22:00:00+01:00",
         "values": {
-          "temperatureC": 0.5,
-          "windDirectionDeg": 249,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 18.5,
+          "temperatureC": -0.8,
+          "windDirectionDeg": 266,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 14.83,
           "precipitation1hMm": 0,
-          "pressureHpa": 1017.0,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
+          "pressureHpa": 1019.5,
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
         }
       },
       {
         "validAt": "2026-12-14T22:00:00Z",
         "validAtLocal": "2026-12-14T23:00:00+01:00",
         "values": {
-          "temperatureC": 0.2,
-          "windDirectionDeg": 246,
+          "temperatureC": -1.1,
+          "windDirectionDeg": 259,
           "windSpeedKmh": 9.25,
           "windGustKmh": 16.67,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1017.2,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
+          "precipitation1hMm": 0.5,
+          "pressureHpa": 1019.9,
+          "weatherCode": 68,
+          "weatherSymbol": "rain"
         }
       },
       {
         "validAt": "2026-12-14T23:00:00Z",
         "validAtLocal": "2026-12-15T00:00:00+01:00",
         "values": {
-          "temperatureC": 0.1,
-          "windDirectionDeg": 245,
+          "temperatureC": -1.2,
+          "windDirectionDeg": 253,
           "windSpeedKmh": 9.25,
-          "windGustKmh": 18.5,
+          "windGustKmh": 14.83,
           "precipitation1hMm": 0,
-          "pressureHpa": 1017.3,
-          "weatherCode": 61,
-          "weatherSymbol": "rain"
+          "pressureHpa": 1020.3,
+          "weatherCode": 3,
+          "weatherSymbol": "cloud"
         }
       },
       {
         "validAt": "2026-12-15T00:00:00Z",
         "validAtLocal": "2026-12-15T01:00:00+01:00",
         "values": {
-          "temperatureC": -0.1,
-          "windDirectionDeg": 240,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 16.67,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1017.2,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
+          "temperatureC": -1.3,
+          "windDirectionDeg": 239,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 12.96,
+          "precipitation1hMm": 0.3,
+          "pressureHpa": 1020.1,
+          "weatherCode": 68,
+          "weatherSymbol": "rain"
         }
       },
       {
         "validAt": "2026-12-15T01:00:00Z",
         "validAtLocal": "2026-12-15T02:00:00+01:00",
         "values": {
-          "temperatureC": 0.0,
-          "windDirectionDeg": 227,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 18.5,
+          "temperatureC": -1.4,
+          "windDirectionDeg": 237,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 14.83,
           "precipitation1hMm": 0,
-          "pressureHpa": 1017.2,
+          "pressureHpa": 1020.4,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -2357,27 +2273,27 @@
         "validAt": "2026-12-15T02:00:00Z",
         "validAtLocal": "2026-12-15T03:00:00+01:00",
         "values": {
-          "temperatureC": -0.1,
-          "windDirectionDeg": 227,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 18.5,
-          "precipitation1hMm": 0.4,
-          "pressureHpa": 1017.2,
-          "weatherCode": 68,
-          "weatherSymbol": "rain"
+          "temperatureC": -1.3,
+          "windDirectionDeg": 242,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 16.67,
+          "precipitation1hMm": 0,
+          "pressureHpa": 1021.1,
+          "weatherCode": 71,
+          "weatherSymbol": "snow"
         }
       },
       {
         "validAt": "2026-12-15T03:00:00Z",
         "validAtLocal": "2026-12-15T04:00:00+01:00",
         "values": {
-          "temperatureC": 0.6,
-          "windDirectionDeg": 222,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 18.5,
-          "precipitation1hMm": 0.6,
-          "pressureHpa": 1016.3,
-          "weatherCode": 61,
+          "temperatureC": -1.1,
+          "windDirectionDeg": 240,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 14.83,
+          "precipitation1hMm": 0,
+          "pressureHpa": 1020.9,
+          "weatherCode": 68,
           "weatherSymbol": "rain"
         }
       },
@@ -2385,13 +2301,13 @@
         "validAt": "2026-12-15T04:00:00Z",
         "validAtLocal": "2026-12-15T05:00:00+01:00",
         "values": {
-          "temperatureC": 0.6,
-          "windDirectionDeg": 224,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 18.5,
-          "precipitation1hMm": 0.3,
-          "pressureHpa": 1016.7,
-          "weatherCode": 61,
+          "temperatureC": -0.8,
+          "windDirectionDeg": 246,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 14.83,
+          "precipitation1hMm": 0.5,
+          "pressureHpa": 1021.2,
+          "weatherCode": 68,
           "weatherSymbol": "rain"
         }
       },
@@ -2399,13 +2315,13 @@
         "validAt": "2026-12-15T05:00:00Z",
         "validAtLocal": "2026-12-15T06:00:00+01:00",
         "values": {
-          "temperatureC": 0.7,
-          "windDirectionDeg": 226,
+          "temperatureC": -0.7,
+          "windDirectionDeg": 236,
           "windSpeedKmh": 11.12,
-          "windGustKmh": 18.5,
-          "precipitation1hMm": 0.3,
-          "pressureHpa": 1017.3,
-          "weatherCode": 61,
+          "windGustKmh": 14.83,
+          "precipitation1hMm": 0.4,
+          "pressureHpa": 1022.6,
+          "weatherCode": 68,
           "weatherSymbol": "rain"
         }
       },
@@ -2413,41 +2329,41 @@
         "validAt": "2026-12-15T06:00:00Z",
         "validAtLocal": "2026-12-15T07:00:00+01:00",
         "values": {
-          "temperatureC": 1.1,
-          "windDirectionDeg": 231,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 18.5,
-          "precipitation1hMm": 0.2,
-          "pressureHpa": 1018.6,
-          "weatherCode": 51,
-          "weatherSymbol": "drizzle"
+          "temperatureC": -0.5,
+          "windDirectionDeg": 242,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 16.67,
+          "precipitation1hMm": 0.5,
+          "pressureHpa": 1022.8,
+          "weatherCode": 68,
+          "weatherSymbol": "rain"
         }
       },
       {
         "validAt": "2026-12-15T07:00:00Z",
         "validAtLocal": "2026-12-15T08:00:00+01:00",
         "values": {
-          "temperatureC": 1.7,
-          "windDirectionDeg": 236,
+          "temperatureC": 0.2,
+          "windDirectionDeg": 247,
           "windSpeedKmh": 11.12,
-          "windGustKmh": 20.38,
+          "windGustKmh": 18.5,
           "precipitation1hMm": 0.2,
-          "pressureHpa": 1019.3,
-          "weatherCode": 51,
-          "weatherSymbol": "drizzle"
+          "pressureHpa": 1023.2,
+          "weatherCode": 68,
+          "weatherSymbol": "rain"
         }
       },
       {
         "validAt": "2026-12-15T08:00:00Z",
         "validAtLocal": "2026-12-15T09:00:00+01:00",
         "values": {
-          "temperatureC": 1.7,
-          "windDirectionDeg": 228,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 20.38,
+          "temperatureC": 0.1,
+          "windDirectionDeg": 242,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 18.5,
           "precipitation1hMm": 0.2,
-          "pressureHpa": 1019.3,
-          "weatherCode": 61,
+          "pressureHpa": 1023.4,
+          "weatherCode": 68,
           "weatherSymbol": "rain"
         }
       },
@@ -2455,27 +2371,27 @@
         "validAt": "2026-12-15T09:00:00Z",
         "validAtLocal": "2026-12-15T10:00:00+01:00",
         "values": {
-          "temperatureC": 2.3,
-          "windDirectionDeg": 233,
-          "windSpeedKmh": 12.96,
-          "windGustKmh": 20.38,
-          "precipitation1hMm": 0.1,
-          "pressureHpa": 1019.9,
-          "weatherCode": 61,
-          "weatherSymbol": "rain"
+          "temperatureC": 0.4,
+          "windDirectionDeg": 245,
+          "windSpeedKmh": 11.12,
+          "windGustKmh": 18.5,
+          "precipitation1hMm": 0.2,
+          "pressureHpa": 1023.8,
+          "weatherCode": 51,
+          "weatherSymbol": "drizzle"
         }
       },
       {
         "validAt": "2026-12-15T10:00:00Z",
         "validAtLocal": "2026-12-15T11:00:00+01:00",
         "values": {
-          "temperatureC": 3.0,
-          "windDirectionDeg": 230,
-          "windSpeedKmh": 12.96,
-          "windGustKmh": 20.38,
-          "precipitation1hMm": 0.2,
-          "pressureHpa": 1020.7,
-          "weatherCode": 61,
+          "temperatureC": 1.7,
+          "windDirectionDeg": 238,
+          "windSpeedKmh": 11.12,
+          "windGustKmh": 16.67,
+          "precipitation1hMm": 0.1,
+          "pressureHpa": 1024.2,
+          "weatherCode": 68,
           "weatherSymbol": "rain"
         }
       },
@@ -2483,40 +2399,40 @@
         "validAt": "2026-12-15T11:00:00Z",
         "validAtLocal": "2026-12-15T12:00:00+01:00",
         "values": {
-          "temperatureC": 3.7,
-          "windDirectionDeg": 236,
-          "windSpeedKmh": 12.96,
-          "windGustKmh": 20.38,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1020.9,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
+          "temperatureC": 2.3,
+          "windDirectionDeg": 249,
+          "windSpeedKmh": 11.12,
+          "windGustKmh": 16.67,
+          "precipitation1hMm": 0.1,
+          "pressureHpa": 1024.2,
+          "weatherCode": 68,
+          "weatherSymbol": "rain"
         }
       },
       {
         "validAt": "2026-12-15T12:00:00Z",
         "validAtLocal": "2026-12-15T13:00:00+01:00",
         "values": {
-          "temperatureC": 4.2,
-          "windDirectionDeg": 231,
-          "windSpeedKmh": 12.96,
-          "windGustKmh": 22.21,
+          "temperatureC": 2.8,
+          "windDirectionDeg": 245,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 16.67,
           "precipitation1hMm": 0.1,
-          "pressureHpa": 1019.8,
-          "weatherCode": 51,
-          "weatherSymbol": "drizzle"
+          "pressureHpa": 1023.8,
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
         }
       },
       {
         "validAt": "2026-12-15T13:00:00Z",
         "validAtLocal": "2026-12-15T14:00:00+01:00",
         "values": {
-          "temperatureC": 4.4,
-          "windDirectionDeg": 234,
-          "windSpeedKmh": 12.96,
-          "windGustKmh": 22.21,
-          "precipitation1hMm": 0.3,
-          "pressureHpa": 1020.5,
+          "temperatureC": 3.0,
+          "windDirectionDeg": 248,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 18.5,
+          "precipitation1hMm": 0.2,
+          "pressureHpa": 1024.0,
           "weatherCode": 61,
           "weatherSymbol": "rain"
         }
@@ -2525,40 +2441,40 @@
         "validAt": "2026-12-15T14:00:00Z",
         "validAtLocal": "2026-12-15T15:00:00+01:00",
         "values": {
-          "temperatureC": 5.1,
-          "windDirectionDeg": 238,
-          "windSpeedKmh": 12.96,
-          "windGustKmh": 20.38,
+          "temperatureC": 2.9,
+          "windDirectionDeg": 249,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 16.67,
           "precipitation1hMm": 0.2,
-          "pressureHpa": 1020.4,
-          "weatherCode": 51,
-          "weatherSymbol": "drizzle"
+          "pressureHpa": 1023.7,
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
         }
       },
       {
         "validAt": "2026-12-15T15:00:00Z",
         "validAtLocal": "2026-12-15T16:00:00+01:00",
         "values": {
-          "temperatureC": 4.7,
-          "windDirectionDeg": 240,
-          "windSpeedKmh": 12.96,
-          "windGustKmh": 20.38,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1021.0,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
+          "temperatureC": 2.5,
+          "windDirectionDeg": 247,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 14.83,
+          "precipitation1hMm": 0.1,
+          "pressureHpa": 1024.0,
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
         }
       },
       {
         "validAt": "2026-12-15T16:00:00Z",
         "validAtLocal": "2026-12-15T17:00:00+01:00",
         "values": {
-          "temperatureC": 3.9,
-          "windDirectionDeg": 243,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 20.38,
+          "temperatureC": 2.2,
+          "windDirectionDeg": 245,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 16.67,
           "precipitation1hMm": 0,
-          "pressureHpa": 1021.4,
+          "pressureHpa": 1024.2,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -2567,12 +2483,12 @@
         "validAt": "2026-12-15T17:00:00Z",
         "validAtLocal": "2026-12-15T18:00:00+01:00",
         "values": {
-          "temperatureC": 3.4,
-          "windDirectionDeg": 243,
-          "windSpeedKmh": 12.96,
-          "windGustKmh": 20.38,
+          "temperatureC": 2.0,
+          "windDirectionDeg": 234,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 16.67,
           "precipitation1hMm": 0,
-          "pressureHpa": 1021.4,
+          "pressureHpa": 1024.0,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -2581,54 +2497,54 @@
         "validAt": "2026-12-15T18:00:00Z",
         "validAtLocal": "2026-12-15T19:00:00+01:00",
         "values": {
-          "temperatureC": 3.3,
-          "windDirectionDeg": 235,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 20.38,
+          "temperatureC": 1.7,
+          "windDirectionDeg": 223,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 14.83,
           "precipitation1hMm": 0,
-          "pressureHpa": 1021.4,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
+          "pressureHpa": 1023.8,
+          "weatherCode": 51,
+          "weatherSymbol": "drizzle"
         }
       },
       {
         "validAt": "2026-12-15T19:00:00Z",
         "validAtLocal": "2026-12-15T20:00:00+01:00",
         "values": {
-          "temperatureC": 3.0,
-          "windDirectionDeg": 237,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 20.38,
-          "precipitation1hMm": 0.6,
-          "pressureHpa": 1021.5,
-          "weatherCode": 51,
-          "weatherSymbol": "drizzle"
+          "temperatureC": 1.5,
+          "windDirectionDeg": 229,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 14.83,
+          "precipitation1hMm": 0.2,
+          "pressureHpa": 1023.6,
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
         }
       },
       {
         "validAt": "2026-12-15T20:00:00Z",
         "validAtLocal": "2026-12-15T21:00:00+01:00",
         "values": {
-          "temperatureC": 2.7,
-          "windDirectionDeg": 244,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 20.38,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1021.7,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
+          "temperatureC": 1.3,
+          "windDirectionDeg": 232,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 14.83,
+          "precipitation1hMm": 0.5,
+          "pressureHpa": 1023.2,
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
         }
       },
       {
         "validAt": "2026-12-15T21:00:00Z",
         "validAtLocal": "2026-12-15T22:00:00+01:00",
         "values": {
-          "temperatureC": 2.6,
-          "windDirectionDeg": 240,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 18.5,
+          "temperatureC": 1.1,
+          "windDirectionDeg": 223,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 14.83,
           "precipitation1hMm": 0,
-          "pressureHpa": 1022.1,
+          "pressureHpa": 1023.4,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -2637,40 +2553,40 @@
         "validAt": "2026-12-15T22:00:00Z",
         "validAtLocal": "2026-12-15T23:00:00+01:00",
         "values": {
-          "temperatureC": 2.6,
-          "windDirectionDeg": 241,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 16.67,
+          "temperatureC": 0.9,
+          "windDirectionDeg": 226,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 12.96,
           "precipitation1hMm": 0,
-          "pressureHpa": 1022.4,
-          "weatherCode": 61,
-          "weatherSymbol": "rain"
+          "pressureHpa": 1023.4,
+          "weatherCode": 3,
+          "weatherSymbol": "cloud"
         }
       },
       {
         "validAt": "2026-12-15T23:00:00Z",
         "validAtLocal": "2026-12-16T00:00:00+01:00",
         "values": {
-          "temperatureC": 2.1,
-          "windDirectionDeg": 240,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 16.67,
+          "temperatureC": 0.8,
+          "windDirectionDeg": 221,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 14.83,
           "precipitation1hMm": 0,
-          "pressureHpa": 1022.4,
-          "weatherCode": 61,
-          "weatherSymbol": "rain"
+          "pressureHpa": 1023.4,
+          "weatherCode": 3,
+          "weatherSymbol": "cloud"
         }
       },
       {
         "validAt": "2026-12-16T00:00:00Z",
         "validAtLocal": "2026-12-16T01:00:00+01:00",
         "values": {
-          "temperatureC": 2.2,
-          "windDirectionDeg": 238,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 18.5,
+          "temperatureC": 0.6,
+          "windDirectionDeg": 213,
+          "windSpeedKmh": 7.42,
+          "windGustKmh": 14.83,
           "precipitation1hMm": 0,
-          "pressureHpa": 1021.8,
+          "pressureHpa": 1022.0,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -2679,12 +2595,12 @@
         "validAt": "2026-12-16T01:00:00Z",
         "validAtLocal": "2026-12-16T02:00:00+01:00",
         "values": {
-          "temperatureC": 2.1,
-          "windDirectionDeg": 244,
-          "windSpeedKmh": 9.25,
-          "windGustKmh": 18.5,
+          "temperatureC": 0.6,
+          "windDirectionDeg": 224,
+          "windSpeedKmh": 7.42,
+          "windGustKmh": 16.67,
           "precipitation1hMm": 0,
-          "pressureHpa": 1021.5,
+          "pressureHpa": 1022.5,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -2693,12 +2609,12 @@
         "validAt": "2026-12-16T02:00:00Z",
         "validAtLocal": "2026-12-16T03:00:00+01:00",
         "values": {
-          "temperatureC": 1.9,
-          "windDirectionDeg": 240,
-          "windSpeedKmh": 9.25,
-          "windGustKmh": 18.5,
+          "temperatureC": 0.2,
+          "windDirectionDeg": 220,
+          "windSpeedKmh": 7.42,
+          "windGustKmh": 16.67,
           "precipitation1hMm": 0,
-          "pressureHpa": 1021.4,
+          "pressureHpa": 1022.3,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -2707,12 +2623,12 @@
         "validAt": "2026-12-16T03:00:00Z",
         "validAtLocal": "2026-12-16T04:00:00+01:00",
         "values": {
-          "temperatureC": 1.9,
-          "windDirectionDeg": 246,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 18.5,
+          "temperatureC": 0.7,
+          "windDirectionDeg": 220,
+          "windSpeedKmh": 7.42,
+          "windGustKmh": 14.83,
           "precipitation1hMm": 0,
-          "pressureHpa": 1021.5,
+          "pressureHpa": 1022.4,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -2721,12 +2637,12 @@
         "validAt": "2026-12-16T04:00:00Z",
         "validAtLocal": "2026-12-16T05:00:00+01:00",
         "values": {
-          "temperatureC": 1.5,
-          "windDirectionDeg": 243,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 20.38,
+          "temperatureC": 0.0,
+          "windDirectionDeg": 218,
+          "windSpeedKmh": 9.25,
+          "windGustKmh": 14.83,
           "precipitation1hMm": 0,
-          "pressureHpa": 1021.5,
+          "pressureHpa": 1022.1,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -2735,12 +2651,12 @@
         "validAt": "2026-12-16T05:00:00Z",
         "validAtLocal": "2026-12-16T06:00:00+01:00",
         "values": {
-          "temperatureC": 1.4,
-          "windDirectionDeg": 241,
+          "temperatureC": 0.0,
+          "windDirectionDeg": 221,
           "windSpeedKmh": 11.12,
-          "windGustKmh": 18.5,
+          "windGustKmh": 14.83,
           "precipitation1hMm": 0,
-          "pressureHpa": 1021.8,
+          "pressureHpa": 1021.9,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -2749,12 +2665,12 @@
         "validAt": "2026-12-16T06:00:00Z",
         "validAtLocal": "2026-12-16T07:00:00+01:00",
         "values": {
-          "temperatureC": 1.3,
-          "windDirectionDeg": 232,
+          "temperatureC": 0.1,
+          "windDirectionDeg": 214,
           "windSpeedKmh": 11.12,
-          "windGustKmh": 20.38,
+          "windGustKmh": 16.67,
           "precipitation1hMm": 0,
-          "pressureHpa": 1021.9,
+          "pressureHpa": 1021.7,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -2763,12 +2679,12 @@
         "validAt": "2026-12-16T07:00:00Z",
         "validAtLocal": "2026-12-16T08:00:00+01:00",
         "values": {
-          "temperatureC": 1.6,
-          "windDirectionDeg": 232,
+          "temperatureC": 0.5,
+          "windDirectionDeg": 214,
           "windSpeedKmh": 11.12,
-          "windGustKmh": 20.38,
+          "windGustKmh": 16.67,
           "precipitation1hMm": 0,
-          "pressureHpa": 1022.6,
+          "pressureHpa": 1022.0,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -2777,12 +2693,12 @@
         "validAt": "2026-12-16T08:00:00Z",
         "validAtLocal": "2026-12-16T09:00:00+01:00",
         "values": {
-          "temperatureC": 1.8,
-          "windDirectionDeg": 232,
+          "temperatureC": 0.8,
+          "windDirectionDeg": 209,
           "windSpeedKmh": 11.12,
-          "windGustKmh": 20.38,
+          "windGustKmh": 16.67,
           "precipitation1hMm": 0,
-          "pressureHpa": 1023.0,
+          "pressureHpa": 1022.4,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -2791,12 +2707,12 @@
         "validAt": "2026-12-16T09:00:00Z",
         "validAtLocal": "2026-12-16T10:00:00+01:00",
         "values": {
-          "temperatureC": 2.4,
-          "windDirectionDeg": 236,
-          "windSpeedKmh": 12.96,
-          "windGustKmh": 20.38,
+          "temperatureC": 1.4,
+          "windDirectionDeg": 212,
+          "windSpeedKmh": 11.12,
+          "windGustKmh": 18.5,
           "precipitation1hMm": 0,
-          "pressureHpa": 1023.2,
+          "pressureHpa": 1022.5,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -2805,12 +2721,12 @@
         "validAt": "2026-12-16T10:00:00Z",
         "validAtLocal": "2026-12-16T11:00:00+01:00",
         "values": {
-          "temperatureC": 3.1,
-          "windDirectionDeg": 235,
+          "temperatureC": 2.2,
+          "windDirectionDeg": 215,
           "windSpeedKmh": 12.96,
-          "windGustKmh": 20.38,
+          "windGustKmh": 18.5,
           "precipitation1hMm": 0,
-          "pressureHpa": 1022.0,
+          "pressureHpa": 1022.6,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -2819,12 +2735,12 @@
         "validAt": "2026-12-16T11:00:00Z",
         "validAtLocal": "2026-12-16T12:00:00+01:00",
         "values": {
-          "temperatureC": 3.5,
-          "windDirectionDeg": 231,
+          "temperatureC": 2.4,
+          "windDirectionDeg": 214,
           "windSpeedKmh": 12.96,
-          "windGustKmh": 22.21,
+          "windGustKmh": 18.5,
           "precipitation1hMm": 0,
-          "pressureHpa": 1022.0,
+          "pressureHpa": 1021.9,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -2833,12 +2749,12 @@
         "validAt": "2026-12-16T12:00:00Z",
         "validAtLocal": "2026-12-16T13:00:00+01:00",
         "values": {
-          "temperatureC": 4.0,
-          "windDirectionDeg": 228,
+          "temperatureC": 3.0,
+          "windDirectionDeg": 213,
           "windSpeedKmh": 12.96,
-          "windGustKmh": 22.21,
+          "windGustKmh": 18.5,
           "precipitation1hMm": 0,
-          "pressureHpa": 1021.4,
+          "pressureHpa": 1021.5,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -2847,204 +2763,92 @@
         "validAt": "2026-12-16T13:00:00Z",
         "validAtLocal": "2026-12-16T14:00:00+01:00",
         "values": {
-          "temperatureC": 4.4,
-          "windDirectionDeg": 228,
+          "temperatureC": 3.6,
+          "windDirectionDeg": 213,
           "windSpeedKmh": 12.96,
-          "windGustKmh": 20.38,
+          "windGustKmh": 18.5,
           "precipitation1hMm": 0,
           "pressureHpa": 1021.2,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
         }
       },
       {
         "validAt": "2026-12-16T14:00:00Z",
         "validAtLocal": "2026-12-16T15:00:00+01:00",
         "values": {
-          "temperatureC": 4.5,
-          "windDirectionDeg": 234,
+          "temperatureC": 3.4,
+          "windDirectionDeg": 217,
           "windSpeedKmh": 12.96,
-          "windGustKmh": 20.38,
+          "windGustKmh": 18.5,
           "precipitation1hMm": 0,
-          "pressureHpa": 1021.9,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
+          "pressureHpa": 1021.5,
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
         }
       },
       {
         "validAt": "2026-12-16T15:00:00Z",
         "validAtLocal": "2026-12-16T16:00:00+01:00",
         "values": {
-          "temperatureC": 4.3,
-          "windDirectionDeg": 231,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 20.38,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1021.6,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
+          "temperatureC": 3.2,
+          "windDirectionDeg": 212,
+          "windSpeedKmh": 12.96,
+          "windGustKmh": 18.5,
+          "precipitation1hMm": 0.1,
+          "pressureHpa": 1020.7,
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
         }
       },
       {
         "validAt": "2026-12-16T16:00:00Z",
         "validAtLocal": "2026-12-16T17:00:00+01:00",
         "values": {
-          "temperatureC": 4.1,
-          "windDirectionDeg": 231,
+          "temperatureC": 2.9,
+          "windDirectionDeg": 215,
           "windSpeedKmh": 12.96,
           "windGustKmh": 20.38,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1021.9,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
+          "precipitation1hMm": 0.1,
+          "pressureHpa": 1021.0,
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
         }
       },
       {
         "validAt": "2026-12-16T17:00:00Z",
         "validAtLocal": "2026-12-16T18:00:00+01:00",
         "values": {
-          "temperatureC": 3.9,
-          "windDirectionDeg": 224,
+          "temperatureC": 2.8,
+          "windDirectionDeg": 212,
           "windSpeedKmh": 12.96,
           "windGustKmh": 20.38,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1022.0,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
+          "precipitation1hMm": 0.1,
+          "pressureHpa": 1020.6,
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
         }
       },
       {
         "validAt": "2026-12-16T18:00:00Z",
         "validAtLocal": "2026-12-16T19:00:00+01:00",
         "values": {
-          "temperatureC": 3.7,
-          "windDirectionDeg": 225,
-          "windSpeedKmh": 11.12,
+          "temperatureC": 2.8,
+          "windDirectionDeg": 216,
+          "windSpeedKmh": 12.96,
           "windGustKmh": 20.38,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1021.5,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
+          "precipitation1hMm": 0.1,
+          "pressureHpa": 1020.0,
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
         }
       },
       {
         "validAt": "2026-12-16T19:00:00Z",
         "validAtLocal": "2026-12-16T20:00:00+01:00",
         "values": {
-          "temperatureC": 3.4,
-          "windDirectionDeg": 224,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 18.5,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1021.5,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
-        }
-      },
-      {
-        "validAt": "2026-12-16T20:00:00Z",
-        "validAtLocal": "2026-12-16T21:00:00+01:00",
-        "values": {
-          "temperatureC": 3.3,
-          "windDirectionDeg": 232,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 18.5,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1021.6,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
-        }
-      },
-      {
-        "validAt": "2026-12-16T21:00:00Z",
-        "validAtLocal": "2026-12-16T22:00:00+01:00",
-        "values": {
-          "temperatureC": 3.3,
-          "windDirectionDeg": 231,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 18.5,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1021.6,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
-        }
-      },
-      {
-        "validAt": "2026-12-16T22:00:00Z",
-        "validAtLocal": "2026-12-16T23:00:00+01:00",
-        "values": {
-          "temperatureC": 3.0,
-          "windDirectionDeg": 236,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 18.5,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1021.4,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
-        }
-      },
-      {
-        "validAt": "2026-12-16T23:00:00Z",
-        "validAtLocal": "2026-12-17T00:00:00+01:00",
-        "values": {
           "temperatureC": 2.8,
-          "windDirectionDeg": 238,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 18.5,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1021.3,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
-        }
-      },
-      {
-        "validAt": "2026-12-17T00:00:00Z",
-        "validAtLocal": "2026-12-17T01:00:00+01:00",
-        "values": {
-          "temperatureC": 2.8,
-          "windDirectionDeg": 231,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 18.5,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1020.4,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
-        }
-      },
-      {
-        "validAt": "2026-12-17T01:00:00Z",
-        "validAtLocal": "2026-12-17T02:00:00+01:00",
-        "values": {
-          "temperatureC": 2.6,
-          "windDirectionDeg": 226,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 18.5,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1020.3,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
-        }
-      },
-      {
-        "validAt": "2026-12-17T02:00:00Z",
-        "validAtLocal": "2026-12-17T03:00:00+01:00",
-        "values": {
-          "temperatureC": 2.4,
-          "windDirectionDeg": 230,
-          "windSpeedKmh": 11.12,
-          "windGustKmh": 18.5,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1020.1,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
-        }
-      },
-      {
-        "validAt": "2026-12-17T03:00:00Z",
-        "validAtLocal": "2026-12-17T04:00:00+01:00",
-        "values": {
-          "temperatureC": 2.6,
-          "windDirectionDeg": 227,
+          "windDirectionDeg": 220,
           "windSpeedKmh": 11.12,
           "windGustKmh": 20.38,
           "precipitation1hMm": 0,
@@ -3054,83 +2858,41 @@
         }
       },
       {
-        "validAt": "2026-12-17T04:00:00Z",
-        "validAtLocal": "2026-12-17T05:00:00+01:00",
+        "validAt": "2026-12-16T20:00:00Z",
+        "validAtLocal": "2026-12-16T21:00:00+01:00",
         "values": {
           "temperatureC": 2.7,
-          "windDirectionDeg": 231,
+          "windDirectionDeg": 219,
           "windSpeedKmh": 11.12,
           "windGustKmh": 20.38,
           "precipitation1hMm": 0,
-          "pressureHpa": 1019.5,
+          "pressureHpa": 1020.1,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
       },
       {
-        "validAt": "2026-12-17T05:00:00Z",
-        "validAtLocal": "2026-12-17T06:00:00+01:00",
+        "validAt": "2026-12-16T21:00:00Z",
+        "validAtLocal": "2026-12-16T22:00:00+01:00",
         "values": {
-          "temperatureC": 2.8,
-          "windDirectionDeg": 229,
-          "windSpeedKmh": 12.96,
-          "windGustKmh": 18.5,
+          "temperatureC": 2.7,
+          "windDirectionDeg": 221,
+          "windSpeedKmh": 11.12,
+          "windGustKmh": 16.67,
           "precipitation1hMm": 0,
-          "pressureHpa": 1019.6,
+          "pressureHpa": 1020.0,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
       },
       {
-        "validAt": "2026-12-17T06:00:00Z",
-        "validAtLocal": "2026-12-17T07:00:00+01:00",
+        "validAt": "2026-12-16T22:00:00Z",
+        "validAtLocal": "2026-12-16T23:00:00+01:00",
         "values": {
-          "temperatureC": 3.0,
-          "windDirectionDeg": 229,
-          "windSpeedKmh": 12.96,
-          "windGustKmh": 18.5,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1019.2,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
-        }
-      },
-      {
-        "validAt": "2026-12-17T07:00:00Z",
-        "validAtLocal": "2026-12-17T08:00:00+01:00",
-        "values": {
-          "temperatureC": 2.9,
-          "windDirectionDeg": 228,
-          "windSpeedKmh": 12.96,
-          "windGustKmh": 20.38,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1019.3,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
-        }
-      },
-      {
-        "validAt": "2026-12-17T08:00:00Z",
-        "validAtLocal": "2026-12-17T09:00:00+01:00",
-        "values": {
-          "temperatureC": 3.2,
-          "windDirectionDeg": 220,
-          "windSpeedKmh": 12.96,
-          "windGustKmh": 22.21,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1019.4,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
-        }
-      },
-      {
-        "validAt": "2026-12-17T09:00:00Z",
-        "validAtLocal": "2026-12-17T10:00:00+01:00",
-        "values": {
-          "temperatureC": 3.6,
-          "windDirectionDeg": 226,
-          "windSpeedKmh": 12.96,
-          "windGustKmh": 22.21,
+          "temperatureC": 2.6,
+          "windDirectionDeg": 221,
+          "windSpeedKmh": 11.12,
+          "windGustKmh": 16.67,
           "precipitation1hMm": 0,
           "pressureHpa": 1019.9,
           "weatherCode": 3,
@@ -3138,13 +2900,13 @@
         }
       },
       {
-        "validAt": "2026-12-17T10:00:00Z",
-        "validAtLocal": "2026-12-17T11:00:00+01:00",
+        "validAt": "2026-12-16T23:00:00Z",
+        "validAtLocal": "2026-12-17T00:00:00+01:00",
         "values": {
-          "temperatureC": 4.2,
-          "windDirectionDeg": 227,
-          "windSpeedKmh": 14.83,
-          "windGustKmh": 24.08,
+          "temperatureC": 2.5,
+          "windDirectionDeg": 222,
+          "windSpeedKmh": 11.12,
+          "windGustKmh": 16.67,
           "precipitation1hMm": 0,
           "pressureHpa": 1019.8,
           "weatherCode": 3,
@@ -3152,31 +2914,185 @@
         }
       },
       {
+        "validAt": "2026-12-17T00:00:00Z",
+        "validAtLocal": "2026-12-17T01:00:00+01:00",
+        "values": {
+          "temperatureC": 2.7,
+          "windDirectionDeg": 221,
+          "windSpeedKmh": 11.12,
+          "windGustKmh": 16.67,
+          "precipitation1hMm": 0,
+          "pressureHpa": 1018.5,
+          "weatherCode": 3,
+          "weatherSymbol": "cloud"
+        }
+      },
+      {
+        "validAt": "2026-12-17T01:00:00Z",
+        "validAtLocal": "2026-12-17T02:00:00+01:00",
+        "values": {
+          "temperatureC": 2.6,
+          "windDirectionDeg": 216,
+          "windSpeedKmh": 11.12,
+          "windGustKmh": 18.5,
+          "precipitation1hMm": 0.2,
+          "pressureHpa": 1018.4,
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
+        }
+      },
+      {
+        "validAt": "2026-12-17T02:00:00Z",
+        "validAtLocal": "2026-12-17T03:00:00+01:00",
+        "values": {
+          "temperatureC": 2.6,
+          "windDirectionDeg": 213,
+          "windSpeedKmh": 11.12,
+          "windGustKmh": 18.5,
+          "precipitation1hMm": 0.2,
+          "pressureHpa": 1019.7,
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
+        }
+      },
+      {
+        "validAt": "2026-12-17T03:00:00Z",
+        "validAtLocal": "2026-12-17T04:00:00+01:00",
+        "values": {
+          "temperatureC": 3.0,
+          "windDirectionDeg": 213,
+          "windSpeedKmh": 11.12,
+          "windGustKmh": 18.5,
+          "precipitation1hMm": 0.2,
+          "pressureHpa": 1019.6,
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
+        }
+      },
+      {
+        "validAt": "2026-12-17T04:00:00Z",
+        "validAtLocal": "2026-12-17T05:00:00+01:00",
+        "values": {
+          "temperatureC": 2.9,
+          "windDirectionDeg": 217,
+          "windSpeedKmh": 11.12,
+          "windGustKmh": 20.38,
+          "precipitation1hMm": 0.1,
+          "pressureHpa": 1018.8,
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
+        }
+      },
+      {
+        "validAt": "2026-12-17T05:00:00Z",
+        "validAtLocal": "2026-12-17T06:00:00+01:00",
+        "values": {
+          "temperatureC": 3.2,
+          "windDirectionDeg": 214,
+          "windSpeedKmh": 12.96,
+          "windGustKmh": 20.38,
+          "precipitation1hMm": 0.1,
+          "pressureHpa": 1017.4,
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
+        }
+      },
+      {
+        "validAt": "2026-12-17T06:00:00Z",
+        "validAtLocal": "2026-12-17T07:00:00+01:00",
+        "values": {
+          "temperatureC": 3.2,
+          "windDirectionDeg": 212,
+          "windSpeedKmh": 11.12,
+          "windGustKmh": 20.38,
+          "precipitation1hMm": 0.2,
+          "pressureHpa": 1016.9,
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
+        }
+      },
+      {
+        "validAt": "2026-12-17T07:00:00Z",
+        "validAtLocal": "2026-12-17T08:00:00+01:00",
+        "values": {
+          "temperatureC": 3.3,
+          "windDirectionDeg": 211,
+          "windSpeedKmh": 11.12,
+          "windGustKmh": 22.21,
+          "precipitation1hMm": 0.2,
+          "pressureHpa": 1017.0,
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
+        }
+      },
+      {
+        "validAt": "2026-12-17T08:00:00Z",
+        "validAtLocal": "2026-12-17T09:00:00+01:00",
+        "values": {
+          "temperatureC": 3.7,
+          "windDirectionDeg": 207,
+          "windSpeedKmh": 12.96,
+          "windGustKmh": 22.21,
+          "precipitation1hMm": 0.1,
+          "pressureHpa": 1017.4,
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
+        }
+      },
+      {
+        "validAt": "2026-12-17T09:00:00Z",
+        "validAtLocal": "2026-12-17T10:00:00+01:00",
+        "values": {
+          "temperatureC": 4.1,
+          "windDirectionDeg": 211,
+          "windSpeedKmh": 12.96,
+          "windGustKmh": 24.08,
+          "precipitation1hMm": 0.1,
+          "pressureHpa": 1017.6,
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
+        }
+      },
+      {
+        "validAt": "2026-12-17T10:00:00Z",
+        "validAtLocal": "2026-12-17T11:00:00+01:00",
+        "values": {
+          "temperatureC": 4.4,
+          "windDirectionDeg": 214,
+          "windSpeedKmh": 12.96,
+          "windGustKmh": 22.21,
+          "precipitation1hMm": 0.1,
+          "pressureHpa": 1017.6,
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
+        }
+      },
+      {
         "validAt": "2026-12-17T11:00:00Z",
         "validAtLocal": "2026-12-17T12:00:00+01:00",
         "values": {
-          "temperatureC": 4.8,
-          "windDirectionDeg": 229,
-          "windSpeedKmh": 14.83,
-          "windGustKmh": 24.08,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1019.6,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
+          "temperatureC": 4.9,
+          "windDirectionDeg": 212,
+          "windSpeedKmh": 12.96,
+          "windGustKmh": 22.21,
+          "precipitation1hMm": 0.1,
+          "pressureHpa": 1017.5,
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
         }
       },
       {
         "validAt": "2026-12-17T12:00:00Z",
         "validAtLocal": "2026-12-17T13:00:00+01:00",
         "values": {
-          "temperatureC": 5.0,
-          "windDirectionDeg": 232,
-          "windSpeedKmh": 14.83,
-          "windGustKmh": 24.08,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1019.1,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
+          "temperatureC": 5.1,
+          "windDirectionDeg": 217,
+          "windSpeedKmh": 12.96,
+          "windGustKmh": 22.21,
+          "precipitation1hMm": 0.1,
+          "pressureHpa": 1017.1,
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
         }
       },
       {
@@ -3184,39 +3100,39 @@
         "validAtLocal": "2026-12-17T14:00:00+01:00",
         "values": {
           "temperatureC": 5.2,
-          "windDirectionDeg": 234,
+          "windDirectionDeg": 214,
           "windSpeedKmh": 12.96,
-          "windGustKmh": 24.08,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1018.8,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
+          "windGustKmh": 22.21,
+          "precipitation1hMm": 0.3,
+          "pressureHpa": 1016.9,
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
         }
       },
       {
         "validAt": "2026-12-17T14:00:00Z",
         "validAtLocal": "2026-12-17T15:00:00+01:00",
         "values": {
-          "temperatureC": 5.4,
-          "windDirectionDeg": 233,
+          "temperatureC": 5.1,
+          "windDirectionDeg": 216,
           "windSpeedKmh": 11.12,
-          "windGustKmh": 24.08,
-          "precipitation1hMm": 0,
-          "pressureHpa": 1019.2,
-          "weatherCode": 3,
-          "weatherSymbol": "cloud"
+          "windGustKmh": 22.21,
+          "precipitation1hMm": 0.2,
+          "pressureHpa": 1017.4,
+          "weatherCode": 61,
+          "weatherSymbol": "rain"
         }
       },
       {
         "validAt": "2026-12-17T15:00:00Z",
         "validAtLocal": "2026-12-17T16:00:00+01:00",
         "values": {
-          "temperatureC": 4.7,
-          "windDirectionDeg": 225,
+          "temperatureC": 5.3,
+          "windDirectionDeg": 207,
           "windSpeedKmh": 11.12,
-          "windGustKmh": 22.21,
+          "windGustKmh": 20.38,
           "precipitation1hMm": 0,
-          "pressureHpa": 1019.3,
+          "pressureHpa": 1017.4,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -3225,12 +3141,12 @@
         "validAt": "2026-12-17T16:00:00Z",
         "validAtLocal": "2026-12-17T17:00:00+01:00",
         "values": {
-          "temperatureC": 4.3,
-          "windDirectionDeg": 226,
+          "temperatureC": 5.1,
+          "windDirectionDeg": 204,
           "windSpeedKmh": 11.12,
           "windGustKmh": 18.5,
           "precipitation1hMm": 0,
-          "pressureHpa": 1019.4,
+          "pressureHpa": 1017.7,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -3239,12 +3155,12 @@
         "validAt": "2026-12-17T17:00:00Z",
         "validAtLocal": "2026-12-17T18:00:00+01:00",
         "values": {
-          "temperatureC": 4.4,
-          "windDirectionDeg": 221,
+          "temperatureC": 4.2,
+          "windDirectionDeg": 207,
           "windSpeedKmh": 12.96,
-          "windGustKmh": 18.5,
+          "windGustKmh": 20.38,
           "precipitation1hMm": 0,
-          "pressureHpa": 1019.5,
+          "pressureHpa": 1017.9,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -3253,12 +3169,12 @@
         "validAt": "2026-12-17T18:00:00Z",
         "validAtLocal": "2026-12-17T19:00:00+01:00",
         "values": {
-          "temperatureC": 4.3,
-          "windDirectionDeg": 227,
+          "temperatureC": 4.7,
+          "windDirectionDeg": 209,
           "windSpeedKmh": 12.96,
-          "windGustKmh": 20.38,
+          "windGustKmh": 24.08,
           "precipitation1hMm": 0,
-          "pressureHpa": 1019.4,
+          "pressureHpa": 1018.1,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -3267,12 +3183,12 @@
         "validAt": "2026-12-17T19:00:00Z",
         "validAtLocal": "2026-12-17T20:00:00+01:00",
         "values": {
-          "temperatureC": 4.3,
-          "windDirectionDeg": 227,
+          "temperatureC": 4.5,
+          "windDirectionDeg": 206,
           "windSpeedKmh": 12.96,
           "windGustKmh": 22.21,
           "precipitation1hMm": 0,
-          "pressureHpa": 1019.5,
+          "pressureHpa": 1018.3,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -3281,12 +3197,12 @@
         "validAt": "2026-12-17T20:00:00Z",
         "validAtLocal": "2026-12-17T21:00:00+01:00",
         "values": {
-          "temperatureC": 4.5,
-          "windDirectionDeg": 228,
-          "windSpeedKmh": 12.96,
+          "temperatureC": 4.6,
+          "windDirectionDeg": 209,
+          "windSpeedKmh": 11.12,
           "windGustKmh": 20.38,
           "precipitation1hMm": 0,
-          "pressureHpa": 1019.4,
+          "pressureHpa": 1018.4,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -3295,12 +3211,12 @@
         "validAt": "2026-12-17T21:00:00Z",
         "validAtLocal": "2026-12-17T22:00:00+01:00",
         "values": {
-          "temperatureC": 4.5,
-          "windDirectionDeg": 225,
+          "temperatureC": 4.6,
+          "windDirectionDeg": 205,
           "windSpeedKmh": 11.12,
           "windGustKmh": 20.38,
           "precipitation1hMm": 0,
-          "pressureHpa": 1019.2,
+          "pressureHpa": 1018.3,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -3309,12 +3225,12 @@
         "validAt": "2026-12-17T22:00:00Z",
         "validAtLocal": "2026-12-17T23:00:00+01:00",
         "values": {
-          "temperatureC": 4.4,
-          "windDirectionDeg": 227,
+          "temperatureC": 4.5,
+          "windDirectionDeg": 205,
           "windSpeedKmh": 11.12,
           "windGustKmh": 22.21,
           "precipitation1hMm": 0,
-          "pressureHpa": 1019.2,
+          "pressureHpa": 1018.3,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -3323,12 +3239,12 @@
         "validAt": "2026-12-17T23:00:00Z",
         "validAtLocal": "2026-12-18T00:00:00+01:00",
         "values": {
-          "temperatureC": 4.6,
-          "windDirectionDeg": 221,
+          "temperatureC": 4.7,
+          "windDirectionDeg": 205,
           "windSpeedKmh": 12.96,
           "windGustKmh": 22.21,
           "precipitation1hMm": 0,
-          "pressureHpa": 1019.0,
+          "pressureHpa": 1018.4,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -3337,12 +3253,12 @@
         "validAt": "2026-12-18T00:00:00Z",
         "validAtLocal": "2026-12-18T01:00:00+01:00",
         "values": {
-          "temperatureC": 4.4,
-          "windDirectionDeg": 224,
+          "temperatureC": 4.8,
+          "windDirectionDeg": 205,
           "windSpeedKmh": 12.96,
           "windGustKmh": 24.08,
           "precipitation1hMm": 0,
-          "pressureHpa": 1018.6,
+          "pressureHpa": 1017.9,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -3351,12 +3267,12 @@
         "validAt": "2026-12-18T01:00:00Z",
         "validAtLocal": "2026-12-18T02:00:00+01:00",
         "values": {
-          "temperatureC": 4.4,
-          "windDirectionDeg": 226,
+          "temperatureC": 4.9,
+          "windDirectionDeg": 203,
           "windSpeedKmh": 12.96,
           "windGustKmh": 24.08,
           "precipitation1hMm": 0,
-          "pressureHpa": 1018.4,
+          "pressureHpa": 1017.8,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -3365,12 +3281,12 @@
         "validAt": "2026-12-18T02:00:00Z",
         "validAtLocal": "2026-12-18T03:00:00+01:00",
         "values": {
-          "temperatureC": 4.2,
-          "windDirectionDeg": 232,
+          "temperatureC": 4.9,
+          "windDirectionDeg": 209,
           "windSpeedKmh": 12.96,
-          "windGustKmh": 22.21,
+          "windGustKmh": 24.08,
           "precipitation1hMm": 0,
-          "pressureHpa": 1018.2,
+          "pressureHpa": 1017.8,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -3379,12 +3295,12 @@
         "validAt": "2026-12-18T03:00:00Z",
         "validAtLocal": "2026-12-18T04:00:00+01:00",
         "values": {
-          "temperatureC": 4.2,
-          "windDirectionDeg": 233,
+          "temperatureC": 4.8,
+          "windDirectionDeg": 208,
           "windSpeedKmh": 12.96,
-          "windGustKmh": 22.21,
+          "windGustKmh": 24.08,
           "precipitation1hMm": 0,
-          "pressureHpa": 1018.1,
+          "pressureHpa": 1017.7,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -3393,12 +3309,12 @@
         "validAt": "2026-12-18T04:00:00Z",
         "validAtLocal": "2026-12-18T05:00:00+01:00",
         "values": {
-          "temperatureC": 4.2,
-          "windDirectionDeg": 231,
+          "temperatureC": 4.9,
+          "windDirectionDeg": 211,
           "windSpeedKmh": 12.96,
-          "windGustKmh": 22.21,
+          "windGustKmh": 24.08,
           "precipitation1hMm": 0,
-          "pressureHpa": 1018.1,
+          "pressureHpa": 1018.0,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -3407,12 +3323,12 @@
         "validAt": "2026-12-18T05:00:00Z",
         "validAtLocal": "2026-12-18T06:00:00+01:00",
         "values": {
-          "temperatureC": 5.0,
-          "windDirectionDeg": 236,
-          "windSpeedKmh": 14.83,
-          "windGustKmh": 25.92,
+          "temperatureC": 4.9,
+          "windDirectionDeg": 210,
+          "windSpeedKmh": 12.96,
+          "windGustKmh": 24.08,
           "precipitation1hMm": 0,
-          "pressureHpa": 1016.2,
+          "pressureHpa": 1016.6,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -3421,12 +3337,12 @@
         "validAt": "2026-12-18T06:00:00Z",
         "validAtLocal": "2026-12-18T07:00:00+01:00",
         "values": {
-          "temperatureC": 5.2,
-          "windDirectionDeg": 237,
+          "temperatureC": 4.9,
+          "windDirectionDeg": 210,
           "windSpeedKmh": 14.83,
-          "windGustKmh": 27.79,
+          "windGustKmh": 24.08,
           "precipitation1hMm": 0,
-          "pressureHpa": 1016.3,
+          "pressureHpa": 1016.5,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -3435,10 +3351,10 @@
         "validAt": "2026-12-18T07:00:00Z",
         "validAtLocal": "2026-12-18T08:00:00+01:00",
         "values": {
-          "temperatureC": 5.2,
-          "windDirectionDeg": 237,
+          "temperatureC": 4.7,
+          "windDirectionDeg": 209,
           "windSpeedKmh": 14.83,
-          "windGustKmh": 27.79,
+          "windGustKmh": 24.08,
           "precipitation1hMm": 0,
           "pressureHpa": 1016.5,
           "weatherCode": 3,
@@ -3449,8 +3365,8 @@
         "validAt": "2026-12-18T08:00:00Z",
         "validAtLocal": "2026-12-18T09:00:00+01:00",
         "values": {
-          "temperatureC": 5.2,
-          "windDirectionDeg": 239,
+          "temperatureC": 4.8,
+          "windDirectionDeg": 212,
           "windSpeedKmh": 14.83,
           "windGustKmh": 24.08,
           "precipitation1hMm": 0,
@@ -3463,12 +3379,12 @@
         "validAt": "2026-12-18T09:00:00Z",
         "validAtLocal": "2026-12-18T10:00:00+01:00",
         "values": {
-          "temperatureC": 5.4,
-          "windDirectionDeg": 243,
+          "temperatureC": 5.1,
+          "windDirectionDeg": 220,
           "windSpeedKmh": 14.83,
-          "windGustKmh": 25.92,
+          "windGustKmh": 24.08,
           "precipitation1hMm": 0,
-          "pressureHpa": 1016.9,
+          "pressureHpa": 1016.5,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -3477,12 +3393,12 @@
         "validAt": "2026-12-18T10:00:00Z",
         "validAtLocal": "2026-12-18T11:00:00+01:00",
         "values": {
-          "temperatureC": 5.7,
-          "windDirectionDeg": 244,
-          "windSpeedKmh": 14.83,
-          "windGustKmh": 27.79,
+          "temperatureC": 5.5,
+          "windDirectionDeg": 223,
+          "windSpeedKmh": 12.96,
+          "windGustKmh": 25.92,
           "precipitation1hMm": 0,
-          "pressureHpa": 1017.0,
+          "pressureHpa": 1016.5,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -3491,12 +3407,12 @@
         "validAt": "2026-12-18T11:00:00Z",
         "validAtLocal": "2026-12-18T12:00:00+01:00",
         "values": {
-          "temperatureC": 6.2,
-          "windDirectionDeg": 252,
-          "windSpeedKmh": 16.67,
-          "windGustKmh": 31.5,
+          "temperatureC": 6.1,
+          "windDirectionDeg": 230,
+          "windSpeedKmh": 12.96,
+          "windGustKmh": 27.79,
           "precipitation1hMm": 0,
-          "pressureHpa": 1016.8,
+          "pressureHpa": 1016.2,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -3505,12 +3421,12 @@
         "validAt": "2026-12-18T12:00:00Z",
         "validAtLocal": "2026-12-18T13:00:00+01:00",
         "values": {
-          "temperatureC": 6.5,
-          "windDirectionDeg": 253,
-          "windSpeedKmh": 16.67,
-          "windGustKmh": 31.5,
+          "temperatureC": 6.2,
+          "windDirectionDeg": 224,
+          "windSpeedKmh": 14.83,
+          "windGustKmh": 27.79,
           "precipitation1hMm": 0,
-          "pressureHpa": 1016.6,
+          "pressureHpa": 1015.9,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -3519,12 +3435,12 @@
         "validAt": "2026-12-18T13:00:00Z",
         "validAtLocal": "2026-12-18T14:00:00+01:00",
         "values": {
-          "temperatureC": 6.1,
-          "windDirectionDeg": 250,
-          "windSpeedKmh": 16.67,
-          "windGustKmh": 31.5,
+          "temperatureC": 6.0,
+          "windDirectionDeg": 225,
+          "windSpeedKmh": 12.96,
+          "windGustKmh": 27.79,
           "precipitation1hMm": 0,
-          "pressureHpa": 1016.4,
+          "pressureHpa": 1015.6,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -3534,11 +3450,11 @@
         "validAtLocal": "2026-12-18T15:00:00+01:00",
         "values": {
           "temperatureC": 5.9,
-          "windDirectionDeg": 248,
-          "windSpeedKmh": 14.83,
-          "windGustKmh": 29.63,
+          "windDirectionDeg": 228,
+          "windSpeedKmh": 12.96,
+          "windGustKmh": 25.92,
           "precipitation1hMm": 0,
-          "pressureHpa": 1016.2,
+          "pressureHpa": 1015.7,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -3547,12 +3463,12 @@
         "validAt": "2026-12-18T15:00:00Z",
         "validAtLocal": "2026-12-18T16:00:00+01:00",
         "values": {
-          "temperatureC": 5.6,
-          "windDirectionDeg": 247,
-          "windSpeedKmh": 14.83,
-          "windGustKmh": 29.63,
+          "temperatureC": 5.4,
+          "windDirectionDeg": 227,
+          "windSpeedKmh": 12.96,
+          "windGustKmh": 25.92,
           "precipitation1hMm": 0,
-          "pressureHpa": 1016.3,
+          "pressureHpa": 1015.7,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -3561,12 +3477,12 @@
         "validAt": "2026-12-18T16:00:00Z",
         "validAtLocal": "2026-12-18T17:00:00+01:00",
         "values": {
-          "temperatureC": 5.2,
-          "windDirectionDeg": 239,
-          "windSpeedKmh": 14.83,
-          "windGustKmh": 27.79,
+          "temperatureC": 5.0,
+          "windDirectionDeg": 217,
+          "windSpeedKmh": 11.12,
+          "windGustKmh": 24.08,
           "precipitation1hMm": 0,
-          "pressureHpa": 1016.4,
+          "pressureHpa": 1015.7,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -3575,12 +3491,12 @@
         "validAt": "2026-12-18T17:00:00Z",
         "validAtLocal": "2026-12-18T18:00:00+01:00",
         "values": {
-          "temperatureC": 6.2,
-          "windDirectionDeg": 234,
-          "windSpeedKmh": 16.67,
-          "windGustKmh": 31.5,
+          "temperatureC": 5.7,
+          "windDirectionDeg": 209,
+          "windSpeedKmh": 12.96,
+          "windGustKmh": 25.92,
           "precipitation1hMm": 0,
-          "pressureHpa": 1019.1,
+          "pressureHpa": 1016.7,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -3589,12 +3505,12 @@
         "validAt": "2026-12-18T18:00:00Z",
         "validAtLocal": "2026-12-18T19:00:00+01:00",
         "values": {
-          "temperatureC": 6.2,
-          "windDirectionDeg": 232,
-          "windSpeedKmh": 16.67,
-          "windGustKmh": 31.5,
+          "temperatureC": 5.6,
+          "windDirectionDeg": 205,
+          "windSpeedKmh": 12.96,
+          "windGustKmh": 27.79,
           "precipitation1hMm": 0,
-          "pressureHpa": 1019.5,
+          "pressureHpa": 1016.9,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -3603,12 +3519,12 @@
         "validAt": "2026-12-18T19:00:00Z",
         "validAtLocal": "2026-12-18T20:00:00+01:00",
         "values": {
-          "temperatureC": 5.9,
-          "windDirectionDeg": 233,
-          "windSpeedKmh": 16.67,
-          "windGustKmh": 31.5,
+          "temperatureC": 5.2,
+          "windDirectionDeg": 206,
+          "windSpeedKmh": 12.96,
+          "windGustKmh": 27.79,
           "precipitation1hMm": 0,
-          "pressureHpa": 1019.7,
+          "pressureHpa": 1017.0,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -3617,12 +3533,12 @@
         "validAt": "2026-12-18T20:00:00Z",
         "validAtLocal": "2026-12-18T21:00:00+01:00",
         "values": {
-          "temperatureC": 6.0,
-          "windDirectionDeg": 234,
-          "windSpeedKmh": 16.67,
-          "windGustKmh": 31.5,
+          "temperatureC": 5.3,
+          "windDirectionDeg": 213,
+          "windSpeedKmh": 12.96,
+          "windGustKmh": 27.79,
           "precipitation1hMm": 0,
-          "pressureHpa": 1019.7,
+          "pressureHpa": 1017.0,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -3631,12 +3547,12 @@
         "validAt": "2026-12-18T21:00:00Z",
         "validAtLocal": "2026-12-18T22:00:00+01:00",
         "values": {
-          "temperatureC": 5.9,
-          "windDirectionDeg": 233,
-          "windSpeedKmh": 16.67,
-          "windGustKmh": 31.5,
+          "temperatureC": 5.2,
+          "windDirectionDeg": 216,
+          "windSpeedKmh": 12.96,
+          "windGustKmh": 27.79,
           "precipitation1hMm": 0,
-          "pressureHpa": 1019.7,
+          "pressureHpa": 1017.0,
           "weatherCode": 3,
           "weatherSymbol": "cloud"
         }
@@ -3645,12 +3561,96 @@
         "validAt": "2026-12-18T22:00:00Z",
         "validAtLocal": "2026-12-18T23:00:00+01:00",
         "values": {
-          "temperatureC": 5.8,
-          "windDirectionDeg": 231,
-          "windSpeedKmh": 16.67,
-          "windGustKmh": 31.5,
+          "temperatureC": 5.2,
+          "windDirectionDeg": 216,
+          "windSpeedKmh": 14.83,
+          "windGustKmh": 27.79,
           "precipitation1hMm": 0,
-          "pressureHpa": 1019.7
+          "pressureHpa": 1016.9,
+          "weatherCode": 3,
+          "weatherSymbol": "cloud"
+        }
+      },
+      {
+        "validAt": "2026-12-18T23:00:00Z",
+        "validAtLocal": "2026-12-19T00:00:00+01:00",
+        "values": {
+          "temperatureC": 4.2,
+          "windDirectionDeg": 210,
+          "windSpeedKmh": 12.96,
+          "windGustKmh": 24.08,
+          "precipitation1hMm": 0,
+          "pressureHpa": 1016.1,
+          "weatherCode": 3,
+          "weatherSymbol": "cloud"
+        }
+      },
+      {
+        "validAt": "2026-12-19T00:00:00Z",
+        "validAtLocal": "2026-12-19T01:00:00+01:00",
+        "values": {
+          "temperatureC": 4.0,
+          "windDirectionDeg": 206,
+          "windSpeedKmh": 12.96,
+          "windGustKmh": 24.08,
+          "precipitation1hMm": 0,
+          "pressureHpa": 1016.1,
+          "weatherCode": 3,
+          "weatherSymbol": "cloud"
+        }
+      },
+      {
+        "validAt": "2026-12-19T01:00:00Z",
+        "validAtLocal": "2026-12-19T02:00:00+01:00",
+        "values": {
+          "temperatureC": 3.8,
+          "windDirectionDeg": 207,
+          "windSpeedKmh": 12.96,
+          "windGustKmh": 24.08,
+          "precipitation1hMm": 0,
+          "pressureHpa": 1015.9,
+          "weatherCode": 3,
+          "weatherSymbol": "cloud"
+        }
+      },
+      {
+        "validAt": "2026-12-19T02:00:00Z",
+        "validAtLocal": "2026-12-19T03:00:00+01:00",
+        "values": {
+          "temperatureC": 4.1,
+          "windDirectionDeg": 215,
+          "windSpeedKmh": 12.96,
+          "windGustKmh": 24.08,
+          "precipitation1hMm": 0,
+          "pressureHpa": 1015.9,
+          "weatherCode": 3,
+          "weatherSymbol": "cloud"
+        }
+      },
+      {
+        "validAt": "2026-12-19T03:00:00Z",
+        "validAtLocal": "2026-12-19T04:00:00+01:00",
+        "values": {
+          "temperatureC": 4.2,
+          "windDirectionDeg": 212,
+          "windSpeedKmh": 12.96,
+          "windGustKmh": 24.08,
+          "precipitation1hMm": 0,
+          "pressureHpa": 1015.7,
+          "weatherCode": 3,
+          "weatherSymbol": "cloud"
+        }
+      },
+      {
+        "validAt": "2026-12-19T04:00:00Z",
+        "validAtLocal": "2026-12-19T05:00:00+01:00",
+        "values": {
+          "temperatureC": 4.2,
+          "windDirectionDeg": 208,
+          "windSpeedKmh": 12.96,
+          "windGustKmh": 25.92,
+          "precipitation1hMm": 0,
+          "pressureHpa": 1015.7
         }
       }
     ],
@@ -3659,6 +3659,6 @@
       "license": "DWD Open Data; CC BY 4.0 attribution applies"
     }
   },
-  "lastAttemptAt": "2026-12-08T17:01:58Z",
+  "lastAttemptAt": "2026-12-09T02:29:36Z",
   "sourceNote": "Messwerte und MOSMIX-Prognosen sind getrennt. Fehlende Werte bleiben null; CDC-now-Daten sind noch nicht abschließend qualitätsgesichert."
 }
