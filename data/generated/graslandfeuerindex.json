@@ -6,26 +6,22 @@
   },
   "status": "ok",
   "statusReason": "DWD-Prognose ist aktuell",
-  "retrievedAt": "2026-12-21T12:59:56.533Z",
-  "lastSuccessfulAt": "2026-12-21T12:59:56.533Z",
-  "lastAttemptAt": "2026-12-21T12:59:56.533Z",
+  "retrievedAt": "2026-12-22T12:42:57.206Z",
+  "lastSuccessfulAt": "2026-12-22T12:42:57.206Z",
+  "lastAttemptAt": "2026-12-22T12:42:57.206Z",
   "source": {
     "provider": "Deutscher Wetterdienst (DWD), CDC Open Data",
     "url": "https://opendata.dwd.de/climate_environment/CDC/derived_germany/fire_danger_index/grassland/forecast/recent/derived_germany_fire_danger_index_grassland_forecast_recent_2627_v2-0--0.csv.gz",
     "productVersion": "v2-0--0",
-    "dataAsOf": "2026-12-21T04:15:00.000Z",
-    "lastModifiedAt": "2026-12-21T04:20:14.000Z",
+    "dataAsOf": "2026-12-22T04:15:00.000Z",
+    "lastModifiedAt": "2026-12-22T04:20:13.000Z",
     "license": "CC BY 4.0"
   },
   "today": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "index": 1
   },
   "days": [
-    {
-      "date": "2026-12-21",
-      "index": 1
-    },
     {
       "date": "2026-12-22",
       "index": 1
@@ -48,6 +44,10 @@
     },
     {
       "date": "2026-12-27",
+      "index": 1
+    },
+    {
+      "date": "2026-12-28",
       "index": 1
     }
   ]
