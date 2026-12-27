@@ -19,11 +19,11 @@
         "distanceKm": 12.7
       },
       "product": "10-minute air temperature / relative humidity / dew point / station pressure",
-      "measuredAt": "2026-12-26T21:50:00Z",
-      "measuredAtLocal": "2026-12-26T22:50:00+01:00",
-      "retrievedAt": "2026-12-26T22:39:26Z",
-      "retrievedAtLocal": "2026-12-26T23:39:26+01:00",
-      "ageMinutes": 49.4,
+      "measuredAt": "2026-12-27T01:20:00Z",
+      "measuredAtLocal": "2026-12-27T02:20:00+01:00",
+      "retrievedAt": "2026-12-27T01:56:49Z",
+      "retrievedAtLocal": "2026-12-27T02:56:49+01:00",
+      "ageMinutes": 36.8,
       "freshnessThresholdMinutes": 60,
       "qualityLevel": 2,
       "units": {
@@ -32,9 +32,9 @@
         "dewPointC": "°C"
       },
       "values": {
-        "temperatureC": 6.5,
-        "relativeHumidityPercent": 91.9,
-        "dewPointC": 5.3
+        "temperatureC": 7.0,
+        "relativeHumidityPercent": 88.5,
+        "dewPointC": 5.2
       },
       "source": {
         "provider": "DWD Climate Data Center (CDC)",
@@ -54,18 +54,18 @@
         "distanceKm": 23.5
       },
       "product": "10-minute station pressure",
-      "measuredAt": "2026-12-26T21:50:00Z",
-      "measuredAtLocal": "2026-12-26T22:50:00+01:00",
-      "retrievedAt": "2026-12-26T22:39:26Z",
-      "retrievedAtLocal": "2026-12-26T23:39:26+01:00",
-      "ageMinutes": 49.4,
+      "measuredAt": "2026-12-27T01:20:00Z",
+      "measuredAtLocal": "2026-12-27T02:20:00+01:00",
+      "retrievedAt": "2026-12-27T01:56:49Z",
+      "retrievedAtLocal": "2026-12-27T02:56:49+01:00",
+      "ageMinutes": 36.8,
       "freshnessThresholdMinutes": 60,
       "qualityLevel": 2,
       "units": {
         "stationPressureHpa": "hPa"
       },
       "values": {
-        "stationPressureHpa": 1005.5
+        "stationPressureHpa": 1002.8
       },
       "source": {
         "provider": "DWD Climate Data Center (CDC)",
@@ -85,11 +85,11 @@
         "distanceKm": 23.5
       },
       "product": "10-minute wind speed and direction",
-      "measuredAt": "2026-12-26T21:50:00Z",
-      "measuredAtLocal": "2026-12-26T22:50:00+01:00",
-      "retrievedAt": "2026-12-26T22:39:26Z",
-      "retrievedAtLocal": "2026-12-26T23:39:26+01:00",
-      "ageMinutes": 49.4,
+      "measuredAt": "2026-12-27T01:20:00Z",
+      "measuredAtLocal": "2026-12-27T02:20:00+01:00",
+      "retrievedAt": "2026-12-27T01:56:49Z",
+      "retrievedAtLocal": "2026-12-27T02:56:49+01:00",
+      "ageMinutes": 36.8,
       "freshnessThresholdMinutes": 60,
       "qualityLevel": 2,
       "units": {
@@ -97,8 +97,8 @@
         "windDirectionDeg": "degree"
       },
       "values": {
-        "windSpeedKmh": 9.72,
-        "windDirectionDeg": 180.0
+        "windSpeedKmh": 13.68,
+        "windDirectionDeg": 200.0
       },
       "source": {
         "provider": "DWD Climate Data Center (CDC)",
@@ -118,18 +118,18 @@
         "distanceKm": 23.5
       },
       "product": "10-minute extreme wind (maximum gust)",
-      "measuredAt": "2026-12-26T21:50:00Z",
-      "measuredAtLocal": "2026-12-26T22:50:00+01:00",
-      "retrievedAt": "2026-12-26T22:39:26Z",
-      "retrievedAtLocal": "2026-12-26T23:39:26+01:00",
-      "ageMinutes": 49.4,
+      "measuredAt": "2026-12-27T01:20:00Z",
+      "measuredAtLocal": "2026-12-27T02:20:00+01:00",
+      "retrievedAt": "2026-12-27T01:56:49Z",
+      "retrievedAtLocal": "2026-12-27T02:56:49+01:00",
+      "ageMinutes": 36.8,
       "freshnessThresholdMinutes": 60,
       "qualityLevel": 2,
       "units": {
         "windGustKmh": "km/h"
       },
       "values": {
-        "windGustKmh": 16.92
+        "windGustKmh": 21.6
       },
       "source": {
         "provider": "DWD Climate Data Center (CDC)",
@@ -149,11 +149,11 @@
         "distanceKm": 12.7
       },
       "product": "10-minute precipitation sum",
-      "measuredAt": "2026-12-26T21:50:00Z",
-      "measuredAtLocal": "2026-12-26T22:50:00+01:00",
-      "retrievedAt": "2026-12-26T22:39:26Z",
-      "retrievedAtLocal": "2026-12-26T23:39:26+01:00",
-      "ageMinutes": 49.4,
+      "measuredAt": "2026-12-27T01:20:00Z",
+      "measuredAtLocal": "2026-12-27T02:20:00+01:00",
+      "retrievedAt": "2026-12-27T01:56:49Z",
+      "retrievedAtLocal": "2026-12-27T02:56:49+01:00",
+      "ageMinutes": 36.8,
       "freshnessThresholdMinutes": 60,
       "qualityLevel": 2,
       "units": {
@@ -183,9 +183,9 @@
     "distanceKm": 17.34,
     "issuedAt": "2026-12-26T21:00:00Z",
     "issuedAtLocal": "2026-12-26T22:00:00+01:00",
-    "retrievedAt": "2026-12-26T22:39:26Z",
-    "retrievedAtLocal": "2026-12-26T23:39:26+01:00",
-    "ageHours": 1.66,
+    "retrievedAt": "2026-12-27T01:56:49Z",
+    "retrievedAtLocal": "2026-12-27T02:56:49+01:00",
+    "ageHours": 4.95,
     "models": [
       {
         "name": "ICON",
@@ -3659,6 +3659,6 @@
       "license": "DWD Open Data; CC BY 4.0 attribution applies"
     }
   },
-  "lastAttemptAt": "2026-12-26T22:39:26Z",
+  "lastAttemptAt": "2026-12-27T01:56:49Z",
   "sourceNote": "Messwerte und MOSMIX-Prognosen sind getrennt. Fehlende Werte bleiben null; CDC-now-Daten sind noch nicht abschließend qualitätsgesichert."
 }
