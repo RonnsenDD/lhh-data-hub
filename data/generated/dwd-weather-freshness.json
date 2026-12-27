@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "source": "DWD weather snapshot v2",
   "sourceStatus": "ok",
-  "lastAttemptAt": "2026-12-27T08:29:55Z",
+  "lastAttemptAt": "2026-12-27T15:36:06Z",
   "lastSuccessfulAt": null,
   "snapshotPublishedAt": null,
-  "derivedAt": "2026-12-27T08:30:00.180175Z",
+  "derivedAt": "2026-12-27T15:36:16.459406Z",
   "observations": {
     "temperatureHumidity": {
       "status": "ok",
-      "measuredAt": "2026-12-27T07:50:00Z",
-      "retrievedAt": "2026-12-27T08:29:55Z",
+      "measuredAt": "2026-12-27T14:50:00Z",
+      "retrievedAt": "2026-12-27T15:36:06Z",
       "freshnessThresholdMinutes": 60,
       "availableFields": [
         "temperatureC",
@@ -20,8 +20,8 @@
     },
     "stationPressure": {
       "status": "ok",
-      "measuredAt": "2026-12-27T07:50:00Z",
-      "retrievedAt": "2026-12-27T08:29:55Z",
+      "measuredAt": "2026-12-27T14:50:00Z",
+      "retrievedAt": "2026-12-27T15:36:06Z",
       "freshnessThresholdMinutes": 60,
       "availableFields": [
         "stationPressureHpa"
@@ -29,8 +29,8 @@
     },
     "wind": {
       "status": "ok",
-      "measuredAt": "2026-12-27T07:50:00Z",
-      "retrievedAt": "2026-12-27T08:29:55Z",
+      "measuredAt": "2026-12-27T14:50:00Z",
+      "retrievedAt": "2026-12-27T15:36:06Z",
       "freshnessThresholdMinutes": 60,
       "availableFields": [
         "windSpeedKmh",
@@ -39,8 +39,8 @@
     },
     "windGust": {
       "status": "ok",
-      "measuredAt": "2026-12-27T07:50:00Z",
-      "retrievedAt": "2026-12-27T08:29:55Z",
+      "measuredAt": "2026-12-27T14:50:00Z",
+      "retrievedAt": "2026-12-27T15:36:06Z",
       "freshnessThresholdMinutes": 60,
       "availableFields": [
         "windGustKmh"
@@ -48,8 +48,8 @@
     },
     "precipitation": {
       "status": "ok",
-      "measuredAt": "2026-12-27T07:50:00Z",
-      "retrievedAt": "2026-12-27T08:29:55Z",
+      "measuredAt": "2026-12-27T14:50:00Z",
+      "retrievedAt": "2026-12-27T15:36:06Z",
       "freshnessThresholdMinutes": 60,
       "availableFields": [
         "precipitation10MinMm"
@@ -58,19 +58,12 @@
   },
   "forecast": {
     "status": "ok",
-    "issuedAt": "2026-12-27T03:00:00Z",
-    "retrievedAt": "2026-12-27T08:29:55Z",
-    "validAt": "2026-12-27T09:00:00Z",
-    "validThrough": "2027-01-06T10:00:00.000Z",
+    "issuedAt": "2026-12-27T09:00:00Z",
+    "retrievedAt": "2026-12-27T15:36:06Z",
+    "validAt": "2026-12-27T16:00:00Z",
+    "validThrough": "2027-01-06T16:00:00.000Z",
     "hasUsablePoint": true,
     "usableValidTimes": [
-      "2026-12-27T09:00:00Z",
-      "2026-12-27T10:00:00Z",
-      "2026-12-27T11:00:00Z",
-      "2026-12-27T12:00:00Z",
-      "2026-12-27T13:00:00Z",
-      "2026-12-27T14:00:00Z",
-      "2026-12-27T15:00:00Z",
       "2026-12-27T16:00:00Z",
       "2026-12-27T17:00:00Z",
       "2026-12-27T18:00:00Z",
@@ -305,7 +298,13 @@
       "2027-01-06T07:00:00Z",
       "2027-01-06T08:00:00Z",
       "2027-01-06T09:00:00Z",
-      "2027-01-06T10:00:00Z"
+      "2027-01-06T10:00:00Z",
+      "2027-01-06T11:00:00Z",
+      "2027-01-06T12:00:00Z",
+      "2027-01-06T13:00:00Z",
+      "2027-01-06T14:00:00Z",
+      "2027-01-06T15:00:00Z",
+      "2027-01-06T16:00:00Z"
     ]
   }
 }
